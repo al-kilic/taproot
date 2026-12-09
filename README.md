@@ -91,6 +91,8 @@ Estimated at ~4 characters per token ([`eval/results-offline.json`](eval/results
 
 Offline `taproot find` BM25 accuracy using the raw task prompt with zero query rewriting (55 positive tasks): **78% top-1**, **85% top-3**, **95% top-5**.
 
+Search speed: `find.mjs` answers in about 30 ms wall-clock including Node startup (bare `node -e 0` takes about 20 ms) on a 224-skill index, measured on an Apple Silicon Mac on 2026-12-09 (Node 18+).
+
 ### 2. Live Claude Code sessions
 
 Real `claude -p` runs in isolated project folders (`--setting-sources project`), **Claude Haiku 5.5**, 55 tasks where a corpus skill applies + 5 negative tasks where none fits (measured 2026-12-08, raw per-prompt output in [`eval/results-live-haiku.json`](eval/results-live-haiku.json)):
@@ -147,7 +149,7 @@ Taproot ships both as a zero-install CLI on **npm** (`taproot-skills`) and as a 
 | **Google Antigravity** | `agy plugin install https://github.com/al-kilic/taproot` |
 | **Gemini CLI** | `gemini extensions install https://github.com/al-kilic/taproot` |
 
-_The skills.sh command is tested, and the Claude Code plugin passes `claude plugin validate`. The Cursor, Codex, Antigravity, and Gemini CLI commands follow each tool's documented plugin format but are not yet verified end to end. Open an issue if one fails._
+_Tested on 2026-12-09 by installing from GitHub: `npx skills add`, the Claude Code plugin (`/plugin marketplace add` + `/plugin install`), and Antigravity (`agy plugin install`). Gemini CLI, Cursor, and Codex are not tested yet because those tools were not available to the author; the Gemini command follows its documented extension format. Open an issue if one fails._
 | **MCP Server (`stdio`)** | `"command": "npx", "args": ["-y", "taproot-skills", "mcp"]` ([`examples/mcp-config.json`](examples/mcp-config.json)) |
 
 ---
@@ -238,7 +240,7 @@ Agents with Bash access can already run `node ~/.claude/skills/taproot/find.mjs 
 
 <details>
 <summary><strong>How do I run the benchmarks myself?</strong></summary>
-<p>Clone the repo and run <code>npm test</code> (unit + CLI suite) and <code>npm run eval</code> (clones the 9 pinned public skill repos into <code>eval/.corpus/</code> and runs the offline token + BM25 benchmark). <code>npm run eval:live -- --limit 10</code> runs real <code>claude -p</code> sessions and uses your Claude quota.</p>
+<p>Clone the repo and run <code>npm test</code> (unit + CLI suite) and <code>npm run eval</code> (clones the 9 pinned public skill repos into <code>eval/.corpus/</code> and runs the offline token + BM25 benchmark). On macOS the first run after cloning can take over a minute while the OS scans the new files (about 95 s on the author's Mac, mostly waiting, not computing); reruns finish in under a second. <code>npm run eval:live -- --limit 10</code> runs real <code>claude -p</code> sessions and uses your Claude quota.</p>
 </details>
 
 ---
