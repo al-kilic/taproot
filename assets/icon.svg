@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Taproot icon">
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="#0b1116" stroke="#1e293b" stroke-width="3"/>
+  <path d="M26 30 L45 43 M26 47 L45 48 M26 64 L45 64 M26 81 L45 80 M26 98 L45 85" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="30" r="3.5" fill="#64748b"/>
+  <circle cx="24" cy="47" r="3.5" fill="#64748b"/>
+  <circle cx="24" cy="64" r="3.5" fill="#64748b"/>
+  <circle cx="24" cy="81" r="3.5" fill="#64748b"/>
+  <circle cx="24" cy="98" r="3.5" fill="#64748b"/>
+  <path d="M81 55 L97 36 M81 73 L97 92" stroke="#334155" stroke-width="2.5" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <circle cx="102" cy="34" r="4" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="102" cy="94" r="4" fill="none" stroke="#475569" stroke-width="2.5"/>
+  <line x1="82" y1="64" x2="97" y2="64" stroke="#10b981" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="103" cy="64" r="6.5" fill="#34d399"/>
+  <circle cx="64" cy="64" r="17" fill="#064e3b" stroke="#10b981" stroke-width="4"/>
+  <circle cx="64" cy="64" r="6.5" fill="#10b981"/>
+</svg>

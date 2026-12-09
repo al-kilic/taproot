@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 348" width="920" height="348" role="img" aria-label="Terminal preview of taproot doctor, taproot hide, and taproot find">
+  <style>
+    .cmd { font: 600 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f8fafc; }
+    .prompt { font: 700 12.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #10b981; }
+    .out { font: 400 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #cbd5e1; }
+    .dim { font: 400 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748b; }
+    .ok { font: 600 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #34d399; }
+    .warn { font: 600 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #fbbf24; }
+    .bar-title { font: 500 12px/1 system-ui, -apple-system, sans-serif; fill: #94a3b8; }
+  </style>
+
+  <!-- Terminal window shell -->
+  <rect x="1" y="1" width="918" height="346" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="2" y="2" width="916" height="36" rx="11" fill="#161b22"/>
+  <line x1="2" y1="38" x2="918" y2="38" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Traffic lights -->
+  <circle cx="20" cy="20" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="20" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="20" r="5.5" fill="#27c93f"/>
+  <text x="460" y="24" text-anchor="middle" class="bar-title">zsh  -  taproot-skills</text>
+
+  <!-- Command 1: doctor -->
+  <text x="24" y="64" class="prompt">$</text>
+  <text x="40" y="64" class="cmd">npx taproot-skills doctor</text>
+  <text x="24" y="84" class="out">Taproot doctor: 224 skills checked (221 currently in the always-on list)</text>
+  <text x="24" y="102" class="warn">Budget warning: 209 of 221 active skills sit past an 8,000-char listing budget (1% of 200k context).</text>
+  <text x="24" y="120" class="dim">  [compaction-cliff] claude-api: SKILL.md body is 633 lines (111 KB) with no references/ folder</text>
+  <text x="24" y="138" class="dim">  [trigger-overlap]  69% keyword similarity between "sandbox-next" and "sandbox-stable"</text>
+
+  <!-- Command 2: hide -->
+  <text x="24" y="168" class="prompt">$</text>
+  <text x="40" y="168" class="cmd">npx taproot-skills hide --hint ~/.claude/CLAUDE.md</text>
+  <text x="24" y="188" class="out">Router written to ~/.claude/skills/taproot</text>
+  <text x="24" y="206" class="out">224 skills routed in 14 groups: security 40, testing 36, mobile 26, cloud-deploy 24, workflow 24 ...</text>
+  <text x="24" y="224" class="ok">Always-on listing, estimated: 22,538 tokens for the routed skills -&gt; 90 tokens for the router.</text>
+  <text x="24" y="242" class="out">Updated hint block in ~/.claude/CLAUDE.md  |  Hid 221 skills (3 were already manual-only). Undo: taproot restore</text>
+
+  <!-- Command 3: find -->
+  <text x="24" y="272" class="prompt">$</text>
+  <text x="40" y="272" class="cmd">npx taproot-skills find "verify stripe webhook signature" -n 2</text>
+  <text x="24" y="292" class="ok">stripe-best-practices  [payments]  score 11.84</text>
+  <text x="24" y="310" class="dim">    ~/.claude/skills/stripe-best-practices/SKILL.md</text>
+  <text x="24" y="328" class="out">    Best practices for building Stripe integrations: Checkout, PaymentIntents, webhook signatures, and Connect.</text>
+</svg>

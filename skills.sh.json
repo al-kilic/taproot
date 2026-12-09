@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Skill Routing & Diagnostics",
+      "description": "Audit, route, hide, promote, and search hundreds of installed Agent Skills behind one ~90-token router skill.",
+      "skills": [
+        "taproot-manager"
+      ]
+    }
+  ]
+}

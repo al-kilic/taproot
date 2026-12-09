@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a new harness preset, doctor check, or routing improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What real failure mode or friction does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should it work while keeping Taproot zero-dependency?
+    validations:
+      required: true

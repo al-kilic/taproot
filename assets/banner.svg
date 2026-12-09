@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Taproot: one router skill in front of all your agent skills">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="var(--grid-dot)"/>
+    </pattern>
+  </defs>
+  <style>
+    :root {
+      --bg: #f8faf9;
+      --card: #ffffff;
+      --border: #d5e0da;
+      --grid-dot: #d5e0da;
+      --ink: #0f172a;
+      --muted: #475569;
+      --faint: #cbd5e1;
+      --accent: #059669;
+      --accent-bright: #10b981;
+      --accent-soft: #d1fae5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --card: #111922;
+        --border: #1e293b;
+        --grid-dot: #1e293b;
+        --ink: #f8fafc;
+        --muted: #94a3b8;
+        --faint: #334155;
+        --accent: #10b981;
+        --accent-bright: #34d399;
+        --accent-soft: #064e3b;
+      }
+    }
+    .eyebrow { font: 600 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--accent); letter-spacing: 0.08em; }
+    .title { font: 800 42px/1.05 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--ink); letter-spacing: -0.035em; }
+    .sub { font: 400 16.5px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--muted); }
+    .stat-v { font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ink); }
+    .stat-va { font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--accent); }
+    .stat-k { font: 500 11px/1 system-ui, -apple-system, sans-serif; fill: var(--muted); }
+  </style>
+
+  <rect x="1" y="1" width="918" height="248" rx="16" fill="var(--bg)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="916" height="246" rx="15" fill="url(#grid)" opacity="0.7"/>
+
+  <!-- Left geometric root-router emblem -->
+  <g transform="translate(42, 37)">
+    <rect x="0" y="0" width="196" height="176" rx="14" fill="var(--card)" stroke="var(--border)" stroke-width="1.25"/>
+
+    <!-- 7 dormant input skills -->
+    <circle cx="24" cy="24" r="3" fill="var(--faint)"/>
+    <circle cx="24" cy="45" r="3" fill="var(--faint)"/>
+    <circle cx="24" cy="66" r="3" fill="var(--faint)"/>
+    <circle cx="24" cy="88" r="3" fill="var(--faint)"/>
+    <circle cx="24" cy="110" r="3" fill="var(--faint)"/>
+    <circle cx="24" cy="131" r="3" fill="var(--faint)"/>
+    <circle cx="24" cy="152" r="3" fill="var(--faint)"/>
+
+    <path d="M27 24 C 60 24, 66 88, 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <path d="M27 45 C 60 45, 66 88, 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <path d="M27 66 C 60 66, 66 88, 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <path d="M27 88 L 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <path d="M27 110 C 60 110, 66 88, 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <path d="M27 131 C 60 131, 66 88, 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <path d="M27 152 C 60 152, 66 88, 92 88" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+
+    <!-- Unselected branches -->
+    <path d="M116 88 C 138 88, 144 44, 166 44" fill="none" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <path d="M116 88 C 138 88, 144 132, 166 132" fill="none" stroke="var(--faint)" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="170" cy="44" r="4" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+    <circle cx="170" cy="132" r="4" fill="none" stroke="var(--faint)" stroke-width="1.5"/>
+
+    <!-- Selected 1 target skill -->
+    <path d="M116 88 L 164 88" fill="none" stroke="var(--accent)" stroke-width="3"/>
+    <circle cx="170" cy="88" r="6.5" fill="var(--accent-bright)"/>
+
+    <!-- Central router skill node -->
+    <circle cx="104" cy="88" r="22" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.25"/>
+    <circle cx="104" cy="88" r="7" fill="var(--accent)"/>
+  </g>
+
+  <!-- Copy -->
+  <text x="272" y="54" class="eyebrow">AGENT SKILL ROUTER  |  TAPROOT-SKILLS</text>
+  <text x="270" y="96" class="title">Taproot</text>
+  <text x="272" y="125" class="sub">One router skill in front of all your agent skills. Install 200+ skills</text>
+  <text x="272" y="147" class="sub">without hitting context truncation caps or burning tokens every turn.</text>
+
+  <!-- 4 crisp metric cards -->
+  <g transform="translate(272, 166)">
+    <rect x="0" y="0" width="144" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="14" y="21" class="stat-va">-99.6% tokens</text>
+    <text x="14" y="38" class="stat-k">22,538 -&gt; 90 listed</text>
+
+    <rect x="154" y="0" width="142" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="168" y="21" class="stat-v">&lt; 50 ms BM25</text>
+    <text x="168" y="38" class="stat-k">95% top-5 recall</text>
+
+    <rect x="306" y="0" width="146" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="320" y="21" class="stat-v">7+ harnesses</text>
+    <text x="320" y="38" class="stat-k">Claude, Codex, Gemini</text>
+
+    <rect x="462" y="0" width="144" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="476" y="21" class="stat-v">0 dependencies</text>
+    <text x="476" y="38" class="stat-k">Node 18+ &amp; MCP</text>
+  </g>
+</svg>

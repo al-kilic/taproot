@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="880" height="280" role="img" aria-label="Taproot routing architecture: flat skill list vs Taproot two-hop router">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --border: #cbd5e1;
+      --ink: #0f172a;
+      --muted: #475569;
+      --warn: #dc2626;
+      --warn-bg: #fef2f2;
+      --warn-border: #fecaca;
+      --ok: #059669;
+      --ok-bg: #ecfdf5;
+      --ok-border: #a7f3d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --panel: #111922;
+        --border: #334155;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --warn: #f87171;
+        --warn-bg: #2a1215;
+        --warn-border: #7f1d1d;
+        --ok: #34d399;
+        --ok-bg: #062e24;
+        --ok-border: #065f46;
+      }
+    }
+    .h { font: 700 13px/1.2 system-ui, -apple-system, sans-serif; fill: var(--ink); letter-spacing: 0.02em; }
+    .t { font: 400 12.5px/1.3 system-ui, -apple-system, sans-serif; fill: var(--muted); }
+    .m { font: 500 12px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ink); }
+    .mw { font: 600 12px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--warn); }
+    .mo { font: 600 12px/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ok); }
+  </style>
+
+  <rect x="1" y="1" width="878" height="278" rx="12" fill="var(--bg)" stroke="var(--border)"/>
+
+  <!-- Top row: Without Taproot -->
+  <text x="26" y="32" class="h">WITHOUT TAPROOT (FLAT INSTALL)</text>
+  <rect x="26" y="44" width="828" height="72" rx="8" fill="var(--warn-bg)" stroke="var(--warn-border)"/>
+  <text x="44" y="70" class="m">Every turn loads all 224 skill descriptions into system context (~22,538 tokens).</text>
+  <text x="44" y="94" class="mw">Past the 1% context budget (~8k-16k chars), descriptions are silently dropped and skills stop triggering.</text>
+
+  <!-- Bottom row: With Taproot -->
+  <text x="26" y="148" class="h">WITH TAPROOT (PROGRESSIVE TWO-HOP ROUTING)</text>
+
+  <!-- Box 1: Always-on -->
+  <rect x="26" y="162" width="186" height="92" rx="8" fill="var(--ok-bg)" stroke="var(--ok-border)"/>
+  <text x="40" y="185" class="mo">Always in context</text>
+  <text x="40" y="206" class="m">taproot/SKILL.md</text>
+  <text x="40" y="225" class="t">~90 tokens (+ ~80 hint)</text>
+  <text x="40" y="242" class="t">224 skills hidden</text>
+
+  <!-- Arrow 1 -->
+  <path d="M218 208 L 246 208" stroke="var(--ok)" stroke-width="2" fill="none"/>
+  <polygon points="246,204 254,208 246,212" fill="var(--ok)"/>
+
+  <!-- Box 2: Hop 1 -->
+  <rect x="260" y="162" width="276" height="92" rx="8" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="274" y="185" class="h">Hop 1: Pick group or search</text>
+  <text x="274" y="206" class="m">Read branches/security.md</text>
+  <text x="274" y="225" class="t">or run zero-dep BM25 (&lt; 50 ms):</text>
+  <text x="274" y="242" class="m">node find.mjs "semgrep rule"</text>
+
+  <!-- Arrow 2 -->
+  <path d="M542 208 L 570 208" stroke="var(--ok)" stroke-width="2" fill="none"/>
+  <polygon points="570,204 578,208 570,212" fill="var(--ok)"/>
+
+  <!-- Box 3: Hop 2 -->
+  <rect x="584" y="162" width="270" height="92" rx="8" fill="var(--ok-bg)" stroke="var(--ok-border)"/>
+  <text x="598" y="185" class="mo">Hop 2: Read 1 target skill</text>
+  <text x="598" y="206" class="m">semgrep-rule-creator/SKILL.md</text>
+  <text x="598" y="225" class="t">Full instructions loaded on demand.</text>
+  <text x="598" y="242" class="t">/skill-name slash commands still work.</text>
+</svg>

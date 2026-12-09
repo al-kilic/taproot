@@ -1,0 +1,15 @@
+{
+  "name": "taproot",
+  "version": "0.1.0",
+  "skills": "skills",
+  "logo": "assets/icon.png",
+  "description": "One router skill in front of all your agent skills: route hundreds of skills behind a ~90-token index with BM25 search.",
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/taproot",
+  "repository": "https://github.com/al-kilic/taproot",
+  "license": "MIT",
+  "keywords": ["agent-skills", "router", "bm25", "context", "cursor"]
+}

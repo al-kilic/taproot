@@ -1,0 +1,5 @@
+{
+  "name": "taproot",
+  "description": "One router skill in front of all your agent skills: route hundreds of installed skills behind one ~90-token index with BM25 search.",
+  "version": "0.1.0"
+}

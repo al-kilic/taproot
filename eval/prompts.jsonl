@@ -1,0 +1,60 @@
+{"prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.", "expect": ["pptx"]}
+{"prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.", "expect": ["pdf"]}
+{"prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.", "expect": ["xlsx"]}
+{"prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.", "expect": ["docx"]}
+{"prompt": "Help me write a design doc for the new sync service with my team, section by section.", "expect": ["doc-coauthoring", "writing-plans"]}
+{"prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.", "expect": ["internal-comms"]}
+{"prompt": "Make a generative art piece with flow fields and a seed I can tweak.", "expect": ["algorithmic-art"]}
+{"prompt": "I need an animated emoji-sized GIF of a dancing cat for our Slack.", "expect": ["slack-gif-creator"]}
+{"prompt": "Build a landing page that doesn't look like every other template, bold typography.", "expect": ["frontend-design"]}
+{"prompt": "Check my settings page for accessibility and interface guideline issues.", "expect": ["web-design-guidelines"]}
+{"prompt": "My Next.js dashboard re-renders constantly and the bundle is huge, speed it up.", "expect": ["vercel-react-best-practices"]}
+{"prompt": "This component has eleven boolean props now, how should I restructure it?", "expect": ["vercel-composition-patterns"]}
+{"prompt": "Add smooth page-to-page transitions to my React app using the new browser API.", "expect": ["vercel-react-view-transitions"]}
+{"prompt": "Ship this project to Vercel and give me the preview URL.", "expect": ["deploy-to-vercel", "vercel-cli-with-tokens"]}
+{"prompt": "Our Vercel bill doubled last month, find what's costing us.", "expect": ["vercel-optimize"]}
+{"prompt": "The FlatList in my React Native app stutters when scrolling 2,000 rows.", "expect": ["vercel-react-native-skills"]}
+{"prompt": "Set up file-based navigation with tabs and a modal in my Expo app.", "expect": ["expo-router"]}
+{"prompt": "Push an over-the-air update to the production channel of my Expo app.", "expect": ["eas-update"]}
+{"prompt": "Submit my Expo build to the App Store and Google Play.", "expect": ["eas-app-stores"]}
+{"prompt": "Upgrade my Expo project to the latest SDK without breaking things.", "expect": ["expo-upgrade"]}
+{"prompt": "Write a native Swift module and expose it to my Expo app.", "expect": ["expo-module"]}
+{"prompt": "I'm about to write the payment code, let's do it test-first.", "expect": ["test-driven-development"]}
+{"prompt": "This test fails one time in five and I can't figure out why.", "expect": ["systematic-debugging"]}
+{"prompt": "Let's brainstorm what this feature should even do before writing code.", "expect": ["brainstorming"]}
+{"prompt": "I have the spec ready, break it into an implementation plan.", "expect": ["writing-plans"]}
+{"prompt": "Work on this in an isolated checkout so my main branch stays clean.", "expect": ["using-git-worktrees"]}
+{"prompt": "I got review comments on my PR, some of them seem wrong. How do I handle them?", "expect": ["receiving-code-review"]}
+{"prompt": "Three unrelated bugs to fix; can we run them in parallel?", "expect": ["dispatching-parallel-agents", "subagent-driven-development"]}
+{"prompt": "I'm done with the feature branch, wrap it up and decide whether to merge or open a PR.", "expect": ["finishing-a-development-branch"]}
+{"prompt": "Write a new skill that teaches the agent our release process.", "expect": ["writing-skills", "skill-creator"]}
+{"prompt": "Write a Semgrep rule that catches this unsafe deserialization pattern.", "expect": ["semgrep-rule-creator", "semgrep"]}
+{"prompt": "Set up a fuzzing harness for my Rust parser crate.", "expect": ["cargo-fuzz", "harness-writing"]}
+{"prompt": "Check whether this crypto code leaks timing information.", "expect": ["constant-time-analysis", "constant-time-testing"]}
+{"prompt": "Audit this Solana program for common vulnerabilities.", "expect": ["solana-vulnerability-scanner"]}
+{"prompt": "Score this vulnerability with CVSS and write up the severity.", "expect": ["cvss-scoring"]}
+{"prompt": "Review our dependencies for supply chain risk.", "expect": ["supply-chain-risk-auditor"]}
+{"prompt": "Parse this SARIF output from the scanner and summarize the findings.", "expect": ["sarif-parsing"]}
+{"prompt": "Write YARA rules to detect this malware family.", "expect": ["yara-rule-authoring"]}
+{"prompt": "Our GitHub Actions run Claude on pull requests, is that setup exploitable?", "expect": ["agentic-actions-auditor"]}
+{"prompt": "Set up a Python project with uv and ruff the modern way.", "expect": ["modern-python"]}
+{"prompt": "Write a Cloudflare Worker that rate-limits our API, with wrangler config.", "expect": ["workers-best-practices", "workers-development", "wrangler", "cloudflare"]}
+{"prompt": "Store per-room chat state in a Durable Object.", "expect": ["durable-objects"]}
+{"prompt": "Add a Turnstile captcha to the signup form and verify it server-side.", "expect": ["turnstile-spin"]}
+{"prompt": "Our Lighthouse score dropped to 40, find the Core Web Vitals problems.", "expect": ["web-perf"]}
+{"prompt": "Fine-tune a small LLM with DPO on our preference data.", "expect": ["trl-training"]}
+{"prompt": "Will Llama 70B fit on two 24 GB GPUs?", "expect": ["hf-mem"]}
+{"prompt": "Make a quick Gradio demo of our image classifier.", "expect": ["huggingface-gradio"]}
+{"prompt": "Run a sentence embedding model in the browser, no server.", "expect": ["transformers-js"]}
+{"prompt": "Build an MCP server so the agent can talk to our ticketing API.", "expect": ["mcp-builder"]}
+{"prompt": "Use the Claude API with prompt caching and streaming in my Python app.", "expect": ["claude-api"]}
+{"prompt": "Add Stripe subscriptions with a customer portal to my SaaS.", "expect": ["stripe-best-practices", "stripe-implementation-planner"]}
+{"prompt": "Set up a marketplace where sellers get paid out through Stripe.", "expect": ["connect-recommend", "stripe-best-practices"]}
+{"prompt": "Our Postgres queries got slow after the table hit 10M rows, fix the indexes.", "expect": ["supabase-postgres-best-practices"]}
+{"prompt": "Add row level security to our Supabase tables.", "expect": ["supabase", "supabase-postgres-best-practices"]}
+{"prompt": "Test the checkout flow of my local web app in a real browser.", "expect": ["webapp-testing"]}
+{"prompt": "What's the capital of Australia?", "expect": []}
+{"prompt": "Rename the variable `cnt` to `count` in utils.ts.", "expect": []}
+{"prompt": "Explain what a closure is in JavaScript in two sentences.", "expect": []}
+{"prompt": "Fix the typo in the README title.", "expect": []}
+{"prompt": "How many days are there between March 3 and May 17?", "expect": []}

@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report broken skill routing, hiding/restoring issues, or CLI errors.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Taproot & Node Version
+      placeholder: "taproot-skills 0.1.0, Node 22.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: harness
+    attributes:
+      label: Harness & OS
+      multiple: true
+      options:
+        - Claude Code
+        - Cursor
+        - GitHub Copilot
+        - OpenAI Codex CLI
+        - Gemini CLI
+        - Google Antigravity
+        - OpenCode / Other
+        - macOS
+        - Linux
+        - Windows / WSL
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce & Output
+      description: Paste the exact command run and any error or unexpected file state.
+      render: shell
+    validations:
+      required: true

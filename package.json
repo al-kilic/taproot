@@ -1,0 +1,65 @@
+{
+  "name": "taproot-skills",
+  "version": "0.1.0",
+  "description": "One router skill in front of all your agent skills: install hundreds, pay the context cost of one.",
+  "mcpName": "io.github.al-kilic/taproot",
+  "license": "MIT",
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/taproot#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/al-kilic/taproot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/al-kilic/taproot/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "bin": {
+    "taproot": "./cli/taproot.js",
+    "taproot-skills": "./cli/taproot.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cli",
+    "src",
+    "skills",
+    "assets",
+    ".claude-plugin",
+    "skills.sh.json",
+    "server.json"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "eval": "node eval/offline.mjs",
+    "eval:live": "node eval/live.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "skills-sh",
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "antigravity",
+    "cursor",
+    "copilot",
+    "skills",
+    "context",
+    "router",
+    "bm25",
+    "mcp",
+    "mcp-server"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

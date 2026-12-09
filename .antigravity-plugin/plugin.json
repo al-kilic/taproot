@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "taproot",
+  "displayName": "Taproot",
+  "version": "0.1.0",
+  "logo": "assets/icon.png",
+  "description": "One router skill in front of all your agent skills: route hundreds of installed skills behind one ~90-token index with BM25 search.",
+  "suggestedPrompts": [
+    "Audit my installed skills with taproot doctor",
+    "Route my installed skills behind Taproot"
+  ],
+  "category": ["Developer Tools"],
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/taproot",
+  "repository": "https://github.com/al-kilic/taproot",
+  "license": "MIT",
+  "keywords": ["agent-skills", "router", "bm25", "context"]
+}

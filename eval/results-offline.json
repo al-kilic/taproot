@@ -1,0 +1,250 @@
+{
+  "corpus": {
+    "skills": 224,
+    "groups": [
+      [
+        "security",
+        40
+      ],
+      [
+        "testing",
+        36
+      ],
+      [
+        "mobile",
+        26
+      ],
+      [
+        "cloud-deploy",
+        24
+      ],
+      [
+        "workflow",
+        24
+      ],
+      [
+        "ai-ml",
+        18
+      ],
+      [
+        "frontend",
+        10
+      ],
+      [
+        "writing",
+        9
+      ],
+      [
+        "payments",
+        8
+      ],
+      [
+        "docs-office",
+        7
+      ],
+      [
+        "design",
+        6
+      ],
+      [
+        "backend",
+        6
+      ],
+      [
+        "data",
+        3
+      ],
+      [
+        "other",
+        7
+      ]
+    ]
+  },
+  "cost": [
+    {
+      "skills": 25,
+      "flat": 2614,
+      "router": 70,
+      "saved": 0.973221117061974
+    },
+    {
+      "skills": 50,
+      "flat": 5131,
+      "router": 86,
+      "saved": 0.983239134671604
+    },
+    {
+      "skills": 100,
+      "flat": 9757,
+      "router": 86,
+      "saved": 0.9911858153120836
+    },
+    {
+      "skills": 200,
+      "flat": 19294,
+      "router": 90,
+      "saved": 0.995335337410594
+    },
+    {
+      "skills": 224,
+      "flat": 22538,
+      "router": 90,
+      "saved": 0.9960067441654096
+    }
+  ],
+  "search": {
+    "prompts": 55,
+    "top1": 0.7818181818181819,
+    "top3": 0.8545454545454545,
+    "top5": 0.9454545454545454
+  },
+  "expectedGroups": {
+    "pptx": "docs-office",
+    "pdf": "docs-office",
+    "xlsx": "docs-office",
+    "docx": "docs-office",
+    "doc-coauthoring": "writing",
+    "internal-comms": "writing",
+    "algorithmic-art": "design",
+    "slack-gif-creator": "design",
+    "frontend-design": "design",
+    "web-design-guidelines": "frontend",
+    "vercel-react-best-practices": "frontend",
+    "vercel-composition-patterns": "frontend",
+    "vercel-react-view-transitions": "frontend",
+    "deploy-to-vercel": "cloud-deploy",
+    "vercel-optimize": "cloud-deploy",
+    "vercel-react-native-skills": "mobile",
+    "expo-router": "mobile",
+    "eas-update": "mobile",
+    "eas-app-stores": "mobile",
+    "expo-upgrade": "mobile",
+    "expo-module": "mobile",
+    "test-driven-development": "testing",
+    "systematic-debugging": "testing",
+    "brainstorming": "workflow",
+    "writing-plans": "writing",
+    "using-git-worktrees": "workflow",
+    "receiving-code-review": "workflow",
+    "dispatching-parallel-agents": "other",
+    "finishing-a-development-branch": "workflow",
+    "writing-skills": "writing",
+    "semgrep-rule-creator": "security",
+    "cargo-fuzz": "testing",
+    "constant-time-analysis": "security",
+    "solana-vulnerability-scanner": "security",
+    "cvss-scoring": "security",
+    "supply-chain-risk-auditor": "security",
+    "sarif-parsing": "security",
+    "yara-rule-authoring": "security",
+    "agentic-actions-auditor": "ai-ml",
+    "modern-python": "writing",
+    "workers-best-practices": "cloud-deploy",
+    "durable-objects": "backend",
+    "turnstile-spin": "backend",
+    "web-perf": "frontend",
+    "trl-training": "ai-ml",
+    "hf-mem": "ai-ml",
+    "huggingface-gradio": "ai-ml",
+    "transformers-js": "other",
+    "mcp-builder": "ai-ml",
+    "claude-api": "ai-ml",
+    "stripe-best-practices": "payments",
+    "connect-recommend": "payments",
+    "supabase-postgres-best-practices": "backend",
+    "supabase": "backend",
+    "webapp-testing": "testing"
+  },
+  "misses": [
+    {
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "got": [
+        "metronome",
+        "writing-lean-proofs",
+        "mcp-builder"
+      ]
+    },
+    {
+      "prompt": "Build a landing page that doesn't look like every other template, bold typography.",
+      "expect": [
+        "frontend-design"
+      ],
+      "got": [
+        "theme-factory",
+        "brand-guidelines",
+        "docx"
+      ]
+    },
+    {
+      "prompt": "The FlatList in my React Native app stutters when scrolling 2,000 rows.",
+      "expect": [
+        "vercel-react-native-skills"
+      ],
+      "got": [
+        "expo-animation",
+        "expo-ui",
+        "expo-web-to-native"
+      ]
+    },
+    {
+      "prompt": "I'm about to write the payment code, let's do it test-first.",
+      "expect": [
+        "test-driven-development"
+      ],
+      "got": [
+        "connect-recommend",
+        "let-fate-decide",
+        "stripe-best-practices"
+      ]
+    },
+    {
+      "prompt": "This test fails one time in five and I can't figure out why.",
+      "expect": [
+        "systematic-debugging"
+      ],
+      "got": [
+        "hf-cloud-sagemaker-deployment-planner",
+        "variant-analysis",
+        "expo-project-structure"
+      ]
+    },
+    {
+      "prompt": "Write a new skill that teaches the agent our release process.",
+      "expect": [
+        "writing-skills",
+        "skill-creator"
+      ],
+      "got": [
+        "expo-upgrade",
+        "trailmark-review-gate",
+        "open-sourcing"
+      ]
+    },
+    {
+      "prompt": "Our GitHub Actions run Claude on pull requests, is that setup exploitable?",
+      "expect": [
+        "agentic-actions-auditor"
+      ],
+      "got": [
+        "gh-cli",
+        "github-triage",
+        "pr-improver"
+      ]
+    },
+    {
+      "prompt": "Fine-tune a small LLM with DPO on our preference data.",
+      "expect": [
+        "trl-training"
+      ],
+      "got": [
+        "huggingface-vision-trainer",
+        "train-sentence-transformers",
+        "expo-data-fetching"
+      ]
+    }
+  ]
+}

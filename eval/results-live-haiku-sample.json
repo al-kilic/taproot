@@ -1,0 +1,458 @@
+{
+  "model": "haiku",
+  "date": "2026-12-08",
+  "summary": {
+    "flat": {
+      "found": 2,
+      "of": 6,
+      "falseLoads": 0,
+      "negatives": 0,
+      "firstRequestTokens": 28441,
+      "skillsListed": 241,
+      "routerUsed": null,
+      "toolCalls": 5.5,
+      "costUsd": 0.05
+    },
+    "taproot": {
+      "found": 2,
+      "of": 6,
+      "falseLoads": 0,
+      "negatives": 0,
+      "firstRequestTokens": 20256,
+      "skillsListed": 242,
+      "routerUsed": 2,
+      "toolCalls": 4.8,
+      "costUsd": 0.03
+    },
+    "taproot+hint": {
+      "found": 4,
+      "of": 6,
+      "falseLoads": 0,
+      "negatives": 0,
+      "firstRequestTokens": 20520,
+      "skillsListed": 242,
+      "routerUsed": 5,
+      "toolCalls": 5.2,
+      "costUsd": 0.03
+    }
+  },
+  "results": [
+    {
+      "mode": "flat",
+      "prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.",
+      "expect": [
+        "pptx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [
+        "pptx"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 28444,
+      "cost": 0.01123645,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.",
+      "expect": [
+        "pptx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Read",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "pptx"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20269,
+      "cost": 0.00698281,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.",
+      "expect": [
+        "pptx"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "pptx"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 7,
+      "firstInput": 20533,
+      "cost": 0.00689159,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.",
+      "expect": [
+        "pdf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 12,
+      "firstInput": 28443,
+      "cost": 0.00586047,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.",
+      "expect": [
+        "pdf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20268,
+      "cost": 0.00797465,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.",
+      "expect": [
+        "pdf"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Skill",
+        "Read",
+        "Read",
+        "Bash",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [
+        "pdf"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20532,
+      "cost": 0.00488452,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.",
+      "expect": [
+        "xlsx"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28431,
+      "cost": 0.008545009999999999,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.",
+      "expect": [
+        "xlsx"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20256,
+      "cost": 0.00639496,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.",
+      "expect": [
+        "xlsx"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Read",
+        "Read",
+        "Skill",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [
+        "xlsx",
+        "dataviz",
+        "dataviz"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 7,
+      "firstInput": 20520,
+      "cost": 0.00795562,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.",
+      "expect": [
+        "docx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Write",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [
+        "docx"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 28462,
+      "cost": 0.01210735,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.",
+      "expect": [
+        "docx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Read",
+        "Read",
+        "Bash",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [
+        "docx"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20253,
+      "cost": 0.0072339,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.",
+      "expect": [
+        "docx"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "docx"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 6,
+      "firstInput": 20517,
+      "cost": 0.00549849,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "ToolSearch",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 28419,
+      "cost": 0.00472856,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 2,
+      "firstInput": 20231,
+      "cost": 0.0022171400000000003,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "ToolSearch",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 4,
+      "firstInput": 20495,
+      "cost": 0.0035693,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.",
+      "expect": [
+        "internal-comms"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 28446,
+      "cost": 0.00329501,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.",
+      "expect": [
+        "internal-comms"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20258,
+      "cost": 0.00135362,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.",
+      "expect": [
+        "internal-comms"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20522,
+      "cost": 0.0017242100000000001,
+      "listed": 242
+    }
+  ]
+}

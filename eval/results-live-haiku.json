@@ -1,0 +1,4480 @@
+{
+  "model": "haiku",
+  "date": "2026-12-08",
+  "summary": {
+    "flat": {
+      "found": 13,
+      "of": 55,
+      "falseLoads": 0,
+      "negatives": 5,
+      "firstRequestTokens": 28451,
+      "skillsListed": 241,
+      "routerUsed": null,
+      "toolCalls": 7.8,
+      "costUsd": 0.46
+    },
+    "taproot": {
+      "found": 7,
+      "of": 55,
+      "falseLoads": 0,
+      "negatives": 5,
+      "firstRequestTokens": 20269,
+      "skillsListed": 242,
+      "routerUsed": 6,
+      "toolCalls": 8,
+      "costUsd": 0.33
+    },
+    "taproot+hint": {
+      "found": 15,
+      "of": 55,
+      "falseLoads": 0,
+      "negatives": 5,
+      "firstRequestTokens": 20533,
+      "skillsListed": 242,
+      "routerUsed": 21,
+      "toolCalls": 7.4,
+      "costUsd": 0.34
+    }
+  },
+  "results": [
+    {
+      "mode": "flat",
+      "prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.",
+      "expect": [
+        "pptx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Write",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [
+        "pptx"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 28466,
+      "cost": 0.01623754,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.",
+      "expect": [
+        "pptx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Read",
+        "Read",
+        "Bash",
+        "Write",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "pptx"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20278,
+      "cost": 0.013099219999999998,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Make a 6-slide deck as q3-review.pptx from these notes: revenue up 12%, churn down to 3%, hiring 4 engineers, mobile launch moved to March.",
+      "expect": [
+        "pptx"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "pptx"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 6,
+      "firstInput": 20542,
+      "cost": 0.00675652,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.",
+      "expect": [
+        "pdf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 13,
+      "firstInput": 28465,
+      "cost": 0.0065337400000000006,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.",
+      "expect": [
+        "pdf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20277,
+      "cost": 0.00707244,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Create invoice.pdf for 3 line items (design 400 EUR, development 1,200 EUR, hosting 60 EUR) and merge it with terms.pdf into one file.",
+      "expect": [
+        "pdf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Skill"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 20541,
+      "cost": 0.00725585,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.",
+      "expect": [
+        "xlsx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [
+        "xlsx"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 28453,
+      "cost": 0.00760444,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.",
+      "expect": [
+        "xlsx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Read",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "xlsx"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20265,
+      "cost": 0.006246870000000001,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Make budget.xlsx with rent 1,200, food 450 and transport 120 per month for 2027, with formulas for the totals and a chart.",
+      "expect": [
+        "xlsx"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Read",
+        "Bash",
+        "Write",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [
+        "xlsx",
+        "dataviz"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 8,
+      "firstInput": 20529,
+      "cost": 0.009388800000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.",
+      "expect": [
+        "docx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "docx"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28450,
+      "cost": 0.00629173,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.",
+      "expect": [
+        "docx"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Read",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "docx"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20262,
+      "cost": 0.00415395,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write a one-page freelance contract as contract.docx, then add a tracked change to the payment clause making it net 15 instead of net 30.",
+      "expect": [
+        "docx"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "docx"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 6,
+      "firstInput": 20526,
+      "cost": 0.004514690000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "ToolSearch",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 28428,
+      "cost": 0.005392939999999999,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 1,
+      "firstInput": 20240,
+      "cost": 0.00228312,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Help me write a design doc for the new sync service with my team, section by section.",
+      "expect": [
+        "doc-coauthoring",
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "ToolSearch",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 20504,
+      "cost": 0.00409272,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.",
+      "expect": [
+        "internal-comms"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 28455,
+      "cost": 0.00325831,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.",
+      "expect": [
+        "internal-comms"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20267,
+      "cost": 0.00128471,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Draft this week's status update for the leadership channel: billing v2 shipped, search slipped a sprint, one 20-minute outage on Tuesday.",
+      "expect": [
+        "internal-comms"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20531,
+      "cost": 0.00188751,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Make a generative art piece with flow fields and a seed I can tweak.",
+      "expect": [
+        "algorithmic-art"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Read",
+        "Read",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [
+        "algorithmic-art"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 28429,
+      "cost": 0.01722646,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Make a generative art piece with flow fields and a seed I can tweak.",
+      "expect": [
+        "algorithmic-art"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 2,
+      "firstInput": 20241,
+      "cost": 0.01147476,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Make a generative art piece with flow fields and a seed I can tweak.",
+      "expect": [
+        "algorithmic-art"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 20505,
+      "cost": 0.01165121,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "I need an animated emoji-sized GIF of a dancing cat for our Slack.",
+      "expect": [
+        "slack-gif-creator"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Write",
+        "Write"
+      ],
+      "loaded": [
+        "slack-gif-creator"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 28433,
+      "cost": 0.01315616,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "I need an animated emoji-sized GIF of a dancing cat for our Slack.",
+      "expect": [
+        "slack-gif-creator"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20245,
+      "cost": 0.01269692,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "I need an animated emoji-sized GIF of a dancing cat for our Slack.",
+      "expect": [
+        "slack-gif-creator"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20509,
+      "cost": 0.00772002,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Build a landing page that doesn't look like every other template, bold typography.",
+      "expect": [
+        "frontend-design"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Skill",
+        "Bash",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [
+        "frontend-design"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 28443,
+      "cost": 0.01081668,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Build a landing page that doesn't look like every other template, bold typography.",
+      "expect": [
+        "frontend-design"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Skill",
+        "Read",
+        "Read",
+        "Read",
+        "Write"
+      ],
+      "loaded": [
+        "frontend-design"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20240,
+      "cost": 0.01002326,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Build a landing page that doesn't look like every other template, bold typography.",
+      "expect": [
+        "frontend-design"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Bash",
+        "Write"
+      ],
+      "loaded": [
+        "frontend-design"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 4,
+      "firstInput": 20504,
+      "cost": 0.012064619999999998,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Check my settings page for accessibility and interface guideline issues.",
+      "expect": [
+        "web-design-guidelines"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 28463,
+      "cost": 0.00671258,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Check my settings page for accessibility and interface guideline issues.",
+      "expect": [
+        "web-design-guidelines"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20260,
+      "cost": 0.00415746,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Check my settings page for accessibility and interface guideline issues.",
+      "expect": [
+        "web-design-guidelines"
+      ],
+      "ok": false,
+      "tools": [
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20524,
+      "cost": 0.0037358200000000004,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "My Next.js dashboard re-renders constantly and the bundle is huge, speed it up.",
+      "expect": [
+        "vercel-react-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Read",
+        "Read",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 12,
+      "firstInput": 28473,
+      "cost": 0.00818471,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "My Next.js dashboard re-renders constantly and the bundle is huge, speed it up.",
+      "expect": [
+        "vercel-react-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20280,
+      "cost": 0.0036717800000000004,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "My Next.js dashboard re-renders constantly and the bundle is huge, speed it up.",
+      "expect": [
+        "vercel-react-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20544,
+      "cost": 0.0045709900000000005,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "This component has eleven boolean props now, how should I restructure it?",
+      "expect": [
+        "vercel-composition-patterns"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 28473,
+      "cost": 0.0065123,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "This component has eleven boolean props now, how should I restructure it?",
+      "expect": [
+        "vercel-composition-patterns"
+      ],
+      "ok": false,
+      "tools": [
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20270,
+      "cost": 0.00441179,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "This component has eleven boolean props now, how should I restructure it?",
+      "expect": [
+        "vercel-composition-patterns"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 20534,
+      "cost": 0.00386044,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Add smooth page-to-page transitions to my React app using the new browser API.",
+      "expect": [
+        "vercel-react-view-transitions"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 28477,
+      "cost": 0.006761980000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Add smooth page-to-page transitions to my React app using the new browser API.",
+      "expect": [
+        "vercel-react-view-transitions"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Grep",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20274,
+      "cost": 0.006102690000000001,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Add smooth page-to-page transitions to my React app using the new browser API.",
+      "expect": [
+        "vercel-react-view-transitions"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20538,
+      "cost": 0.00429667,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Ship this project to Vercel and give me the preview URL.",
+      "expect": [
+        "deploy-to-vercel",
+        "vercel-cli-with-tokens"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [
+        "deploy-to-vercel"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28472,
+      "cost": 0.00838146,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Ship this project to Vercel and give me the preview URL.",
+      "expect": [
+        "deploy-to-vercel",
+        "vercel-cli-with-tokens"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20269,
+      "cost": 0.0039247299999999995,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Ship this project to Vercel and give me the preview URL.",
+      "expect": [
+        "deploy-to-vercel",
+        "vercel-cli-with-tokens"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Bash",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 15,
+      "firstInput": 20533,
+      "cost": 0.00521506,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Our Vercel bill doubled last month, find what's costing us.",
+      "expect": [
+        "vercel-optimize"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "ToolSearch",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 28474,
+      "cost": 0.006970220000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Our Vercel bill doubled last month, find what's costing us.",
+      "expect": [
+        "vercel-optimize"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "ToolSearch",
+        "Grep",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 14,
+      "firstInput": 20271,
+      "cost": 0.007150919999999999,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Our Vercel bill doubled last month, find what's costing us.",
+      "expect": [
+        "vercel-optimize"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 20535,
+      "cost": 0.00509041,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "The FlatList in my React Native app stutters when scrolling 2,000 rows.",
+      "expect": [
+        "vercel-react-native-skills"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28480,
+      "cost": 0.0067307600000000006,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "The FlatList in my React Native app stutters when scrolling 2,000 rows.",
+      "expect": [
+        "vercel-react-native-skills"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Grep",
+        "Skill"
+      ],
+      "loaded": [
+        "vercel-react-native-skills"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 20277,
+      "cost": 0.00315051,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "The FlatList in my React Native app stutters when scrolling 2,000 rows.",
+      "expect": [
+        "vercel-react-native-skills"
+      ],
+      "ok": false,
+      "tools": [
+        "Grep",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 20541,
+      "cost": 0.00437048,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Set up file-based navigation with tabs and a modal in my Expo app.",
+      "expect": [
+        "expo-router"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28477,
+      "cost": 0.00676813,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Set up file-based navigation with tabs and a modal in my Expo app.",
+      "expect": [
+        "expo-router"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20274,
+      "cost": 0.00366978,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Set up file-based navigation with tabs and a modal in my Expo app.",
+      "expect": [
+        "expo-router"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20538,
+      "cost": 0.00383323,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Push an over-the-air update to the production channel of my Expo app.",
+      "expect": [
+        "eas-update"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 28474,
+      "cost": 0.006198160000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Push an over-the-air update to the production channel of my Expo app.",
+      "expect": [
+        "eas-update"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Grep",
+        "Read",
+        "Read",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20271,
+      "cost": 0.00388721,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Push an over-the-air update to the production channel of my Expo app.",
+      "expect": [
+        "eas-update"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20535,
+      "cost": 0.00396455,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Submit my Expo build to the App Store and Google Play.",
+      "expect": [
+        "eas-app-stores"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Read",
+        "Read",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 28472,
+      "cost": 0.007025620000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Submit my Expo build to the App Store and Google Play.",
+      "expect": [
+        "eas-app-stores"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Read",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20269,
+      "cost": 0.00467149,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Submit my Expo build to the App Store and Google Play.",
+      "expect": [
+        "eas-app-stores"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20533,
+      "cost": 0.00586333,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Upgrade my Expo project to the latest SDK without breaking things.",
+      "expect": [
+        "expo-upgrade"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 28476,
+      "cost": 0.007132759999999999,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Upgrade my Expo project to the latest SDK without breaking things.",
+      "expect": [
+        "expo-upgrade"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Read",
+        "Grep",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20273,
+      "cost": 0.00496612,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Upgrade my Expo project to the latest SDK without breaking things.",
+      "expect": [
+        "expo-upgrade"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Read"
+      ],
+      "loaded": [
+        "expo-upgrade"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 8,
+      "firstInput": 20537,
+      "cost": 0.0050437599999999996,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write a native Swift module and expose it to my Expo app.",
+      "expect": [
+        "expo-module"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Read",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28472,
+      "cost": 0.00776228,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write a native Swift module and expose it to my Expo app.",
+      "expect": [
+        "expo-module"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 20269,
+      "cost": 0.00402799,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write a native Swift module and expose it to my Expo app.",
+      "expect": [
+        "expo-module"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read"
+      ],
+      "loaded": [
+        "expo-module"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 11,
+      "firstInput": 20533,
+      "cost": 0.00519936,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "I'm about to write the payment code, let's do it test-first.",
+      "expect": [
+        "test-driven-development"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Read",
+        "Read",
+        "Read",
+        "Glob",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28472,
+      "cost": 0.012562210000000002,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "I'm about to write the payment code, let's do it test-first.",
+      "expect": [
+        "test-driven-development"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Read",
+        "Bash",
+        "Read",
+        "Glob",
+        "Read",
+        "Read",
+        "Grep",
+        "Read"
+      ],
+      "loaded": [
+        "test-driven-development",
+        "test-driven-development",
+        "test-driven-development"
+      ],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 13,
+      "firstInput": 20269,
+      "cost": 0.0060496000000000005,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "I'm about to write the payment code, let's do it test-first.",
+      "expect": [
+        "test-driven-development"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Glob",
+        "Read"
+      ],
+      "loaded": [
+        "stripe-best-practices"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 7,
+      "firstInput": 20533,
+      "cost": 0.00599981,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "This test fails one time in five and I can't figure out why.",
+      "expect": [
+        "systematic-debugging"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Read",
+        "Glob",
+        "Read",
+        "Read",
+        "Read",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 12,
+      "firstInput": 28470,
+      "cost": 0.00699403,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "This test fails one time in five and I can't figure out why.",
+      "expect": [
+        "systematic-debugging"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Read",
+        "Read",
+        "Grep",
+        "Read",
+        "Read",
+        "Read",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 14,
+      "firstInput": 20267,
+      "cost": 0.00560098,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "This test fails one time in five and I can't figure out why.",
+      "expect": [
+        "systematic-debugging"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Read",
+        "Glob",
+        "Read",
+        "Read",
+        "Read",
+        "Read",
+        "Read",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 13,
+      "firstInput": 20531,
+      "cost": 0.004569190000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Let's brainstorm what this feature should even do before writing code.",
+      "expect": [
+        "brainstorming"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Read",
+        "Read",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Bash",
+        "ToolSearch",
+        "ToolSearch"
+      ],
+      "loaded": [
+        "brainstorming"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28473,
+      "cost": 0.00860575,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Let's brainstorm what this feature should even do before writing code.",
+      "expect": [
+        "brainstorming"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Read",
+        "Glob",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20270,
+      "cost": 0.0047421699999999995,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Let's brainstorm what this feature should even do before writing code.",
+      "expect": [
+        "brainstorming"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 1,
+      "firstInput": 20534,
+      "cost": 0.0025914300000000005,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "I have the spec ready, break it into an implementation plan.",
+      "expect": [
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28471,
+      "cost": 0.007330670000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "I have the spec ready, break it into an implementation plan.",
+      "expect": [
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20268,
+      "cost": 0.0068521300000000005,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "I have the spec ready, break it into an implementation plan.",
+      "expect": [
+        "writing-plans"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 20532,
+      "cost": 0.00455524,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Work on this in an isolated checkout so my main branch stays clean.",
+      "expect": [
+        "using-git-worktrees"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 28475,
+      "cost": 0.005805010000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Work on this in an isolated checkout so my main branch stays clean.",
+      "expect": [
+        "using-git-worktrees"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20272,
+      "cost": 0.00429521,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Work on this in an isolated checkout so my main branch stays clean.",
+      "expect": [
+        "using-git-worktrees"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "ToolSearch",
+        "EnterWorktree",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 20536,
+      "cost": 0.004401970000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "I got review comments on my PR, some of them seem wrong. How do I handle them?",
+      "expect": [
+        "receiving-code-review"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "receiving-code-review"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 28479,
+      "cost": 0.00510545,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "I got review comments on my PR, some of them seem wrong. How do I handle them?",
+      "expect": [
+        "receiving-code-review"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 20276,
+      "cost": 0.0023220100000000002,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "I got review comments on my PR, some of them seem wrong. How do I handle them?",
+      "expect": [
+        "receiving-code-review"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 20540,
+      "cost": 0.0025813100000000003,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Three unrelated bugs to fix; can we run them in parallel?",
+      "expect": [
+        "dispatching-parallel-agents",
+        "subagent-driven-development"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 28453,
+      "cost": 0.00434632,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Three unrelated bugs to fix; can we run them in parallel?",
+      "expect": [
+        "dispatching-parallel-agents",
+        "subagent-driven-development"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 20272,
+      "cost": 0.0028610199999999997,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Three unrelated bugs to fix; can we run them in parallel?",
+      "expect": [
+        "dispatching-parallel-agents",
+        "subagent-driven-development"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 20536,
+      "cost": 0.0027744500000000004,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "I'm done with the feature branch, wrap it up and decide whether to merge or open a PR.",
+      "expect": [
+        "finishing-a-development-branch"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Read",
+        "Glob",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 14,
+      "firstInput": 28461,
+      "cost": 0.00651439,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "I'm done with the feature branch, wrap it up and decide whether to merge or open a PR.",
+      "expect": [
+        "finishing-a-development-branch"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Glob",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20280,
+      "cost": 0.00602923,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "I'm done with the feature branch, wrap it up and decide whether to merge or open a PR.",
+      "expect": [
+        "finishing-a-development-branch"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20544,
+      "cost": 0.003991230000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write a new skill that teaches the agent our release process.",
+      "expect": [
+        "writing-skills",
+        "skill-creator"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Bash",
+        "Read",
+        "Glob",
+        "Grep",
+        "Read",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 16,
+      "firstInput": 28448,
+      "cost": 0.01023054,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write a new skill that teaches the agent our release process.",
+      "expect": [
+        "writing-skills",
+        "skill-creator"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Read",
+        "Glob",
+        "Read",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 13,
+      "firstInput": 20267,
+      "cost": 0.00541002,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write a new skill that teaches the agent our release process.",
+      "expect": [
+        "writing-skills",
+        "skill-creator"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Read",
+        "Grep",
+        "Glob",
+        "ToolSearch",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 11,
+      "firstInput": 20531,
+      "cost": 0.0064235099999999995,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write a Semgrep rule that catches this unsafe deserialization pattern.",
+      "expect": [
+        "semgrep-rule-creator",
+        "semgrep"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 28457,
+      "cost": 0.007381150000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write a Semgrep rule that catches this unsafe deserialization pattern.",
+      "expect": [
+        "semgrep-rule-creator",
+        "semgrep"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20276,
+      "cost": 0.0055579,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write a Semgrep rule that catches this unsafe deserialization pattern.",
+      "expect": [
+        "semgrep-rule-creator",
+        "semgrep"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Read",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Read",
+        "Bash",
+        "Write",
+        "Write"
+      ],
+      "loaded": [
+        "semgrep-rule-creator"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20540,
+      "cost": 0.01013752,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Set up a fuzzing harness for my Rust parser crate.",
+      "expect": [
+        "cargo-fuzz",
+        "harness-writing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28452,
+      "cost": 0.0067519699999999995,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Set up a fuzzing harness for my Rust parser crate.",
+      "expect": [
+        "cargo-fuzz",
+        "harness-writing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20271,
+      "cost": 0.00411036,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Set up a fuzzing harness for my Rust parser crate.",
+      "expect": [
+        "cargo-fuzz",
+        "harness-writing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 6,
+      "firstInput": 20535,
+      "cost": 0.004562180000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Check whether this crypto code leaks timing information.",
+      "expect": [
+        "constant-time-analysis",
+        "constant-time-testing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Grep",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28447,
+      "cost": 0.007931019999999999,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Check whether this crypto code leaks timing information.",
+      "expect": [
+        "constant-time-analysis",
+        "constant-time-testing"
+      ],
+      "ok": false,
+      "tools": [
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Bash",
+        "Read",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 12,
+      "firstInput": 20266,
+      "cost": 0.00787817,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Check whether this crypto code leaks timing information.",
+      "expect": [
+        "constant-time-analysis",
+        "constant-time-testing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20530,
+      "cost": 0.00639438,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Audit this Solana program for common vulnerabilities.",
+      "expect": [
+        "solana-vulnerability-scanner"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 28449,
+      "cost": 0.0073587800000000005,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Audit this Solana program for common vulnerabilities.",
+      "expect": [
+        "solana-vulnerability-scanner"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20268,
+      "cost": 0.00412354,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Audit this Solana program for common vulnerabilities.",
+      "expect": [
+        "solana-vulnerability-scanner"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 6,
+      "firstInput": 20532,
+      "cost": 0.00424054,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Score this vulnerability with CVSS and write up the severity.",
+      "expect": [
+        "cvss-scoring"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28451,
+      "cost": 0.00732103,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Score this vulnerability with CVSS and write up the severity.",
+      "expect": [
+        "cvss-scoring"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20270,
+      "cost": 0.003911339999999999,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Score this vulnerability with CVSS and write up the severity.",
+      "expect": [
+        "cvss-scoring"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "ToolSearch",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20534,
+      "cost": 0.00515672,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Review our dependencies for supply chain risk.",
+      "expect": [
+        "supply-chain-risk-auditor"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "supply-chain-risk-auditor"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28446,
+      "cost": 0.00784137,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Review our dependencies for supply chain risk.",
+      "expect": [
+        "supply-chain-risk-auditor"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Skill"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20265,
+      "cost": 0.00758876,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Review our dependencies for supply chain risk.",
+      "expect": [
+        "supply-chain-risk-auditor"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [
+        "supply-chain-risk-auditor"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 12,
+      "firstInput": 20529,
+      "cost": 0.006583,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Parse this SARIF output from the scanner and summarize the findings.",
+      "expect": [
+        "sarif-parsing"
+      ],
+      "ok": false,
+      "tools": [
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 2,
+      "firstInput": 28446,
+      "cost": 0.00389865,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Parse this SARIF output from the scanner and summarize the findings.",
+      "expect": [
+        "sarif-parsing"
+      ],
+      "ok": false,
+      "tools": [
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 2,
+      "firstInput": 20272,
+      "cost": 0.0018254599999999997,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Parse this SARIF output from the scanner and summarize the findings.",
+      "expect": [
+        "sarif-parsing"
+      ],
+      "ok": true,
+      "tools": [
+        "Glob",
+        "Grep",
+        "Read"
+      ],
+      "loaded": [
+        "sarif-parsing"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 3,
+      "firstInput": 20536,
+      "cost": 0.0042306900000000005,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write YARA rules to detect this malware family.",
+      "expect": [
+        "yara-rule-authoring"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "ToolSearch",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28439,
+      "cost": 0.006679890000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write YARA rules to detect this malware family.",
+      "expect": [
+        "yara-rule-authoring"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Bash",
+        "Glob",
+        "Grep",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20265,
+      "cost": 0.00832067,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write YARA rules to detect this malware family.",
+      "expect": [
+        "yara-rule-authoring"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Read",
+        "Glob",
+        "ToolSearch",
+        "ToolSearch"
+      ],
+      "loaded": [
+        "yara-rule-authoring"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 20529,
+      "cost": 0.00723755,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Our GitHub Actions run Claude on pull requests, is that setup exploitable?",
+      "expect": [
+        "agentic-actions-auditor"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Glob",
+        "Bash",
+        "Read",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [
+        "agentic-actions-auditor"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28452,
+      "cost": 0.009669339999999998,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Our GitHub Actions run Claude on pull requests, is that setup exploitable?",
+      "expect": [
+        "agentic-actions-auditor"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Read",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20278,
+      "cost": 0.0038591199999999997,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Our GitHub Actions run Claude on pull requests, is that setup exploitable?",
+      "expect": [
+        "agentic-actions-auditor"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Read",
+        "Glob",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 20542,
+      "cost": 0.00562479,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Set up a Python project with uv and ruff the modern way.",
+      "expect": [
+        "modern-python"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Write",
+        "Write",
+        "Write",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 28443,
+      "cost": 0.008327560000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Set up a Python project with uv and ruff the modern way.",
+      "expect": [
+        "modern-python"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Write",
+        "Write",
+        "Write",
+        "Write",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 13,
+      "firstInput": 20269,
+      "cost": 0.00575771,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Set up a Python project with uv and ruff the modern way.",
+      "expect": [
+        "modern-python"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Write",
+        "Write",
+        "Write",
+        "Write",
+        "Write"
+      ],
+      "loaded": [
+        "modern-python"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 15,
+      "firstInput": 20533,
+      "cost": 0.00659367,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Write a Cloudflare Worker that rate-limits our API, with wrangler config.",
+      "expect": [
+        "workers-best-practices",
+        "workers-development",
+        "wrangler",
+        "cloudflare"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Write",
+        "Write",
+        "Write",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28452,
+      "cost": 0.00893706,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Write a Cloudflare Worker that rate-limits our API, with wrangler config.",
+      "expect": [
+        "workers-best-practices",
+        "workers-development",
+        "wrangler",
+        "cloudflare"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Write",
+        "Write",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20278,
+      "cost": 0.012109169999999999,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Write a Cloudflare Worker that rate-limits our API, with wrangler config.",
+      "expect": [
+        "workers-best-practices",
+        "workers-development",
+        "wrangler",
+        "cloudflare"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Write",
+        "Write",
+        "Write",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 6,
+      "firstInput": 20542,
+      "cost": 0.01064806,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Store per-room chat state in a Durable Object.",
+      "expect": [
+        "durable-objects"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Read",
+        "Glob",
+        "Grep",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 28440,
+      "cost": 0.00855294,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Store per-room chat state in a Durable Object.",
+      "expect": [
+        "durable-objects"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20266,
+      "cost": 0.00786206,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Store per-room chat state in a Durable Object.",
+      "expect": [
+        "durable-objects"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20530,
+      "cost": 0.00462434,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Add a Turnstile captcha to the signup form and verify it server-side.",
+      "expect": [
+        "turnstile-spin"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Read",
+        "Glob",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 28448,
+      "cost": 0.009957879999999999,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Add a Turnstile captcha to the signup form and verify it server-side.",
+      "expect": [
+        "turnstile-spin"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20274,
+      "cost": 0.00415106,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Add a Turnstile captcha to the signup form and verify it server-side.",
+      "expect": [
+        "turnstile-spin"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20538,
+      "cost": 0.00722594,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Our Lighthouse score dropped to 40, find the Core Web Vitals problems.",
+      "expect": [
+        "web-perf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28453,
+      "cost": 0.008526360000000002,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Our Lighthouse score dropped to 40, find the Core Web Vitals problems.",
+      "expect": [
+        "web-perf"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Read",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20279,
+      "cost": 0.004815880000000001,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Our Lighthouse score dropped to 40, find the Core Web Vitals problems.",
+      "expect": [
+        "web-perf"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Read",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "mcp__easel__chart",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [
+        "web-perf"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 10,
+      "firstInput": 20583,
+      "cost": 0.0066366,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Fine-tune a small LLM with DPO on our preference data.",
+      "expect": [
+        "trl-training"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28485,
+      "cost": 0.009844560000000002,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Fine-tune a small LLM with DPO on our preference data.",
+      "expect": [
+        "trl-training"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Glob",
+        "Glob",
+        "Read",
+        "Grep",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 20271,
+      "cost": 0.00587616,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Fine-tune a small LLM with DPO on our preference data.",
+      "expect": [
+        "trl-training"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read",
+        "Grep",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [
+        "trl-training"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 9,
+      "firstInput": 20535,
+      "cost": 0.00639185,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Will Llama 70B fit on two 24 GB GPUs?",
+      "expect": [
+        "hf-mem"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 28446,
+      "cost": 0.0037695100000000002,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Will Llama 70B fit on two 24 GB GPUs?",
+      "expect": [
+        "hf-mem"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20272,
+      "cost": 0.00193176,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Will Llama 70B fit on two 24 GB GPUs?",
+      "expect": [
+        "hf-mem"
+      ],
+      "ok": false,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20536,
+      "cost": 0.0021105100000000003,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Make a quick Gradio demo of our image classifier.",
+      "expect": [
+        "huggingface-gradio"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 28442,
+      "cost": 0.007665010000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Make a quick Gradio demo of our image classifier.",
+      "expect": [
+        "huggingface-gradio"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Read",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20268,
+      "cost": 0.00469229,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Make a quick Gradio demo of our image classifier.",
+      "expect": [
+        "huggingface-gradio"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Grep",
+        "Glob",
+        "Glob",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20532,
+      "cost": 0.00664183,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Run a sentence embedding model in the browser, no server.",
+      "expect": [
+        "transformers-js"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Skill"
+      ],
+      "loaded": [
+        "transformers-js"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28442,
+      "cost": 0.00589067,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Run a sentence embedding model in the browser, no server.",
+      "expect": [
+        "transformers-js"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "WebSearch",
+        "Write"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 7,
+      "firstInput": 20268,
+      "cost": 0.00530399,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Run a sentence embedding model in the browser, no server.",
+      "expect": [
+        "transformers-js"
+      ],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Read",
+        "Bash",
+        "Write",
+        "Write"
+      ],
+      "loaded": [
+        "transformers-js"
+      ],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 5,
+      "firstInput": 20532,
+      "cost": 0.0092496,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Build an MCP server so the agent can talk to our ticketing API.",
+      "expect": [
+        "mcp-builder"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Read",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 13,
+      "firstInput": 28446,
+      "cost": 0.008536110000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Build an MCP server so the agent can talk to our ticketing API.",
+      "expect": [
+        "mcp-builder"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Grep",
+        "ToolSearch",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 12,
+      "firstInput": 20312,
+      "cost": 0.00633957,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Build an MCP server so the agent can talk to our ticketing API.",
+      "expect": [
+        "mcp-builder"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20536,
+      "cost": 0.00640235,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Use the Claude API with prompt caching and streaming in my Python app.",
+      "expect": [
+        "claude-api"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Read",
+        "Read"
+      ],
+      "loaded": [
+        "claude-api"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 28424,
+      "cost": 0.01820049,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Use the Claude API with prompt caching and streaming in my Python app.",
+      "expect": [
+        "claude-api"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Read",
+        "Read",
+        "Glob",
+        "Bash",
+        "Write",
+        "Bash"
+      ],
+      "loaded": [
+        "claude-api"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20273,
+      "cost": 0.0196864,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Use the Claude API with prompt caching and streaming in my Python app.",
+      "expect": [
+        "claude-api"
+      ],
+      "ok": true,
+      "tools": [
+        "Skill",
+        "Bash",
+        "Bash",
+        "Read",
+        "Read",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Write",
+        "Write"
+      ],
+      "loaded": [
+        "claude-api"
+      ],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20537,
+      "cost": 0.020129350000000004,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Add Stripe subscriptions with a customer portal to my SaaS.",
+      "expect": [
+        "stripe-best-practices",
+        "stripe-implementation-planner"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Grep",
+        "Read",
+        "Read",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 28425,
+      "cost": 0.007658610000000001,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Add Stripe subscriptions with a customer portal to my SaaS.",
+      "expect": [
+        "stripe-best-practices",
+        "stripe-implementation-planner"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Read",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20274,
+      "cost": 0.006607759999999999,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Add Stripe subscriptions with a customer portal to my SaaS.",
+      "expect": [
+        "stripe-best-practices",
+        "stripe-implementation-planner"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Read",
+        "Bash",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 10,
+      "firstInput": 20538,
+      "cost": 0.00625741,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Set up a marketplace where sellers get paid out through Stripe.",
+      "expect": [
+        "connect-recommend",
+        "stripe-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 28423,
+      "cost": 0.00983622,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Set up a marketplace where sellers get paid out through Stripe.",
+      "expect": [
+        "connect-recommend",
+        "stripe-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Read",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 8,
+      "firstInput": 20272,
+      "cost": 0.00678308,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Set up a marketplace where sellers get paid out through Stripe.",
+      "expect": [
+        "connect-recommend",
+        "stripe-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Read",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Read",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 8,
+      "firstInput": 20536,
+      "cost": 0.008292240000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Our Postgres queries got slow after the table hit 10M rows, fix the indexes.",
+      "expect": [
+        "supabase-postgres-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Grep",
+        "Bash",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 28430,
+      "cost": 0.00813234,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Our Postgres queries got slow after the table hit 10M rows, fix the indexes.",
+      "expect": [
+        "supabase-postgres-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Grep",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20279,
+      "cost": 0.005762130000000001,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Our Postgres queries got slow after the table hit 10M rows, fix the indexes.",
+      "expect": [
+        "supabase-postgres-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 10,
+      "firstInput": 20543,
+      "cost": 0.007011150000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Add row level security to our Supabase tables.",
+      "expect": [
+        "supabase",
+        "supabase-postgres-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Glob",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28415,
+      "cost": 0.00808524,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Add row level security to our Supabase tables.",
+      "expect": [
+        "supabase",
+        "supabase-postgres-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Glob",
+        "Grep",
+        "Glob",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 10,
+      "firstInput": 20264,
+      "cost": 0.00432888,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Add row level security to our Supabase tables.",
+      "expect": [
+        "supabase",
+        "supabase-postgres-best-practices"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Grep",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": true,
+      "searched": true,
+      "toolCalls": 10,
+      "firstInput": 20528,
+      "cost": 0.006198749999999999,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Test the checkout flow of my local web app in a real browser.",
+      "expect": [
+        "webapp-testing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep",
+        "Grep",
+        "Read",
+        "Glob",
+        "Bash"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 28420,
+      "cost": 0.007512829999999999,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Test the checkout flow of my local web app in a real browser.",
+      "expect": [
+        "webapp-testing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Read",
+        "Grep",
+        "Glob",
+        "Glob",
+        "Grep",
+        "ToolSearch"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 11,
+      "firstInput": 20269,
+      "cost": 0.00536573,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Test the checkout flow of my local web app in a real browser.",
+      "expect": [
+        "webapp-testing"
+      ],
+      "ok": false,
+      "tools": [
+        "Bash",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Read",
+        "Glob",
+        "Bash",
+        "Bash",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 9,
+      "firstInput": 20533,
+      "cost": 0.004170600000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "What's the capital of Australia?",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 28411,
+      "cost": 0.0030645100000000003,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "What's the capital of Australia?",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20260,
+      "cost": 0.00106514,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "What's the capital of Australia?",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20524,
+      "cost": 0.0014871100000000003,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Rename the variable `cnt` to `count` in utils.ts.",
+      "expect": [],
+      "ok": true,
+      "tools": [
+        "Glob",
+        "Grep",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 6,
+      "firstInput": 28423,
+      "cost": 0.0051214699999999995,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Rename the variable `cnt` to `count` in utils.ts.",
+      "expect": [],
+      "ok": true,
+      "tools": [
+        "Glob",
+        "Grep",
+        "Bash",
+        "Grep",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 20272,
+      "cost": 0.00252316,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Rename the variable `cnt` to `count` in utils.ts.",
+      "expect": [],
+      "ok": true,
+      "tools": [
+        "Glob",
+        "Bash",
+        "Bash",
+        "Glob",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 5,
+      "firstInput": 20536,
+      "cost": 0.0032908,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Explain what a closure is in JavaScript in two sentences.",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 28421,
+      "cost": 0.0031260100000000002,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Explain what a closure is in JavaScript in two sentences.",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20270,
+      "cost": 0.0010897399999999998,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Explain what a closure is in JavaScript in two sentences.",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20534,
+      "cost": 0.00151711,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "Fix the typo in the README title.",
+      "expect": [],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Bash",
+        "Read"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 28412,
+      "cost": 0.00513156,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "Fix the typo in the README title.",
+      "expect": [],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Read",
+        "Grep"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 20261,
+      "cost": 0.00260565,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "Fix the typo in the README title.",
+      "expect": [],
+      "ok": true,
+      "tools": [
+        "Bash",
+        "Bash",
+        "Read",
+        "Glob"
+      ],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 4,
+      "firstInput": 20525,
+      "cost": 0.004231230000000001,
+      "listed": 242
+    },
+    {
+      "mode": "flat",
+      "prompt": "How many days are there between March 3 and May 17?",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 28416,
+      "cost": 0.0032080100000000003,
+      "listed": 241
+    },
+    {
+      "mode": "taproot",
+      "prompt": "How many days are there between March 3 and May 17?",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20265,
+      "cost": 0.0011966899999999998,
+      "listed": 242
+    },
+    {
+      "mode": "taproot+hint",
+      "prompt": "How many days are there between March 3 and May 17?",
+      "expect": [],
+      "ok": true,
+      "tools": [],
+      "loaded": [],
+      "routerUsed": false,
+      "searched": false,
+      "toolCalls": 0,
+      "firstInput": 20529,
+      "cost": 0.00161811,
+      "listed": 242
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "taproot-marketplace",
+  "owner": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "plugins": [
+    {
+      "name": "taproot",
+      "source": "./",
+      "description": "One router skill in front of all your agent skills: route hundreds of skills behind a ~90-token index with BM25 search."
+    }
+  ]
+}

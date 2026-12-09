@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="Taproot benchmark charts: 22,538 vs 90 listing tokens and live Claude Haiku 5.5 evaluation">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --border: #cbd5e1;
+      --ink: #0f172a;
+      --muted: #475569;
+      --track: #e2e8f0;
+      --flat: #94a3b8;
+      --warn: #dc2626;
+      --ok: #059669;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --panel: #111922;
+        --border: #334155;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --track: #1e293b;
+        --flat: #64748b;
+        --warn: #f87171;
+        --ok: #10b981;
+      }
+    }
+    .h { font: 700 13px/1.2 system-ui, -apple-system, sans-serif; fill: var(--ink); letter-spacing: 0.02em; }
+    .sub { font: 400 12px/1.3 system-ui, -apple-system, sans-serif; fill: var(--muted); }
+    .lbl { font: 500 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ink); }
+    .val { font: 600 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--muted); }
+    .valo { font: 700 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ok); }
+    .cap { font: 600 10.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--warn); }
+  </style>
+
+  <rect x="1" y="1" width="918" height="298" rx="12" fill="var(--bg)" stroke="var(--border)"/>
+
+  <!-- Left panel: Listing tokens by library size -->
+  <rect x="20" y="20" width="430" height="260" rx="10" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="36" y="46" class="h">ALWAYS-ON LISTING COST (TOKENS / TURN)</text>
+  <text x="36" y="64" class="sub">224 public skills across 9 pinned repos (npm run eval)</text>
+
+  <!-- Truncation budget marker (~2,000-4,000 tokens = ~8k-16k chars) -->
+  <line x1="158" y1="82" x2="158" y2="246" stroke="var(--warn)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="163" y="92" class="cap">1% context cap (~8k chars)</text>
+  <text x="163" y="105" class="cap">skills past line get cut</text>
+
+  <!-- Rows: 25, 50, 100, 224 skills (scale: 280px = 23,000 tokens) -->
+  <g transform="translate(36, 122)">
+    <text x="0" y="11" class="lbl">25 skills</text>
+    <rect x="86" y="0" width="32" height="8" rx="2" fill="var(--flat)"/>
+    <text x="124" y="8" class="val">2,614</text>
+    <rect x="86" y="11" width="3" height="8" rx="1.5" fill="var(--ok)"/>
+    <text x="95" y="19" class="valo">70 tok (-97%)</text>
+  </g>
+
+  <g transform="translate(36, 156)">
+    <text x="0" y="11" class="lbl">50 skills</text>
+    <rect x="86" y="0" width="63" height="8" rx="2" fill="var(--flat)"/>
+    <text x="155" y="8" class="val">5,131</text>
+    <rect x="86" y="11" width="4" height="8" rx="1.5" fill="var(--ok)"/>
+    <text x="96" y="19" class="valo">86 tok (-98%)</text>
+  </g>
+
+  <g transform="translate(36, 190)">
+    <text x="0" y="11" class="lbl">100 skills</text>
+    <rect x="86" y="0" width="119" height="8" rx="2" fill="var(--flat)"/>
+    <text x="211" y="8" class="val">9,757</text>
+    <rect x="86" y="11" width="4" height="8" rx="1.5" fill="var(--ok)"/>
+    <text x="96" y="19" class="valo">86 tok (-99%)</text>
+  </g>
+
+  <g transform="translate(36, 224)">
+    <text x="0" y="11" class="lbl">224 skills</text>
+    <rect x="86" y="0" width="268" height="8" rx="2" fill="var(--flat)"/>
+    <text x="360" y="8" class="val">22,538</text>
+    <rect x="86" y="11" width="4" height="8" rx="1.5" fill="var(--ok)"/>
+    <text x="96" y="19" class="valo">90 tok (-99.6%)</text>
+  </g>
+
+  <!-- Right panel: Live Claude Haiku 5.5 sessions -->
+  <rect x="470" y="20" width="430" height="260" rx="10" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="486" y="46" class="h">LIVE CLAUDE CODE SESSIONS (CLAUDE HAIKU 5.5)</text>
+  <text x="486" y="64" class="sub">55 positive tasks + 5 negatives, isolated --setting-sources project</text>
+
+  <!-- Metric 1: First-request tokens -->
+  <text x="486" y="96" class="sub">First-request input tokens (lower is cheaper &amp; faster)</text>
+  <text x="486" y="116" class="lbl">Flat (224)</text>
+  <rect x="598" y="105" width="218" height="14" rx="3" fill="var(--flat)"/>
+  <text x="822" y="116" class="val">28,451</text>
+
+  <text x="486" y="138" class="lbl">Taproot + hint</text>
+  <rect x="598" y="127" width="157" height="14" rx="3" fill="var(--ok)"/>
+  <text x="761" y="138" class="valo">20,533 (-7,918)</text>
+
+  <!-- Metric 2: Right skill loaded -->
+  <text x="486" y="176" class="sub">Right skill loaded automatically (higher is better; 0/5 false loads)</text>
+  <text x="486" y="196" class="lbl">Flat (truncated)</text>
+  <rect x="598" y="185" width="142" height="14" rx="3" fill="var(--flat)"/>
+  <text x="746" y="196" class="val">13 / 55 (24%)</text>
+
+  <text x="486" y="218" class="lbl">Taproot + hint</text>
+  <rect x="598" y="207" width="164" height="14" rx="3" fill="var(--ok)"/>
+  <text x="768" y="218" class="valo">15 / 55 (27%)</text>
+
+  <text x="486" y="252" class="sub">When Haiku opened the router, it picked the right skill 15 / 21 times (71%).</text>
+  <text x="486" y="268" class="sub">Offline BM25 raw-prompt search: 78% top-1, 85% top-3, 95% top-5.</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "keep": ["frontend-design"],
+  "exclude": ["template-skill"],
+  "groups": {
+    "mobile": ["expo-*", "eas-*"],
+    "security": ["*-scanner", "*-audit", "semgrep-*"]
+  },
+  "labels": {
+    "mobile": "iOS, Android, and Expo apps"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+eval/.corpus/
+eval/.live/
+.DS_Store
+eval/*.log
+.research/
+HANDOFF.md
+.agents/*
+!.agents/plugins/
+.claude/worktrees/
