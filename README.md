@@ -139,13 +139,15 @@ Taproot ships both as a zero-install CLI on **npm** (`taproot-skills`) and as a 
 
 | Channel | Command |
 |---|---|
-| **npm / npx (CLI)** | `npx taproot-skills hide --hint ~/.claude/CLAUDE.md` (or `npm i -g taproot-skills`) |
-| **[skills.sh](https://skills.sh/al-kilic/taproot)** | `npx skills add al-kilic/taproot` (or `npx skills add taproot-skills`) |
+| **npm / npx (CLI)** | `npx taproot-skills doctor` (read-only check), then `npx taproot-skills hide --dry-run --hint ~/.claude/CLAUDE.md` to preview (or `npm i -g taproot-skills`) |
+| **[skills.sh](https://skills.sh/al-kilic/taproot)** | `npx skills add al-kilic/taproot` |
 | **Claude Code Plugin** | `/plugin marketplace add al-kilic/taproot` then `/plugin install taproot@taproot-marketplace` |
 | **Cursor** | `/add-plugin taproot` (or `npx skills add al-kilic/taproot`) |
 | **OpenAI Codex** | `/plugins` -> install from `al-kilic/taproot` (or `npx skills add al-kilic/taproot`) |
 | **Google Antigravity** | `agy plugin install https://github.com/al-kilic/taproot` |
 | **Gemini CLI** | `gemini extensions install https://github.com/al-kilic/taproot` |
+
+_The skills.sh command is tested, and the Claude Code plugin passes `claude plugin validate`. The Cursor, Codex, Antigravity, and Gemini CLI commands follow each tool's documented plugin format but are not yet verified end to end. Open an issue if one fails._
 | **MCP Server (`stdio`)** | `"command": "npx", "args": ["-y", "taproot-skills", "mcp"]` ([`examples/mcp-config.json`](examples/mcp-config.json)) |
 
 ---
