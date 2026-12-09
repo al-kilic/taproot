@@ -142,8 +142,8 @@ Taproot ships both as a zero-install CLI on **npm** (`taproot-skills`) and as a 
 | **npm / npx (CLI)** | `npx taproot-skills doctor` (read-only check), then `npx taproot-skills hide --dry-run --hint ~/.claude/CLAUDE.md` to preview (or `npm i -g taproot-skills`) |
 | **[skills.sh](https://skills.sh/al-kilic/taproot)** | `npx skills add al-kilic/taproot` |
 | **Claude Code Plugin** | `/plugin marketplace add al-kilic/taproot` then `/plugin install taproot@taproot-marketplace` |
-| **Cursor** | `/add-plugin taproot` (or `npx skills add al-kilic/taproot`) |
-| **OpenAI Codex** | `/plugins` -> install from `al-kilic/taproot` (or `npx skills add al-kilic/taproot`) |
+| **Cursor** | `npx skills add al-kilic/taproot` (not yet in the Cursor marketplace) |
+| **OpenAI Codex** | `npx skills add al-kilic/taproot` (not yet in the Codex plugin directory) |
 | **Google Antigravity** | `agy plugin install https://github.com/al-kilic/taproot` |
 | **Gemini CLI** | `gemini extensions install https://github.com/al-kilic/taproot` |
 
