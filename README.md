@@ -181,7 +181,7 @@ In `--park` mode, routed skill folders move into `<out>/.taproot-parked/` with a
 | `taproot restore` | Restore hidden frontmatter, Codex `openai.yaml` marks, parked folders, and `--hint`. |
 | `taproot find "words"` | Run BM25 keyword search over indexed skills (`-n 5`, `--json`). |
 | `taproot status` | Show counts, flat vs routed token estimate, duplicates, missing descriptions, and stale index checks (`--json`). |
-| `taproot doctor` | Lint skills for 8k/16k budget truncation, missing/oversized descriptions (`> 1,536` chars), unquoted YAML colons, `> 500`-line compaction cliffs, name collisions, and overlapping triggers (`--include-plugins`, `--strict`, `--json`). |
+| `taproot doctor` | Lint skills for 8k/16k budget truncation, missing/oversized descriptions (`> 1,536` chars), unquoted YAML colons, `> 500`-line compaction cliffs, name collisions, and overlapping triggers. Counts skills from enabled Claude Code plugins by default (`--no-plugins`, `--strict`, `--json`). |
 | `taproot promote [dir]` | Detect a repo's tech stack and print matching installed skills to keep warm (`--json`). |
 | `taproot mcp` | Start a zero-dependency stdio MCP server exposing `find_skill` and `read_skill`. |
 
@@ -247,7 +247,8 @@ Agents with Bash access can already run `node ~/.claude/skills/taproot/find.mjs 
 
 ## Limits (Plainly Stated)
 
-- **Plugin-managed skills are not hidden in place.** Skills installed via Claude Code `/plugin install` live in `~/.claude/plugins/cache/`, where plugin updates overwrite local edits. `taproot doctor --include-plugins` and `taproot status --include-plugins` inspect them for collisions and budget impact, but `taproot hide` leaves plugin cache files untouched.
+- **Plugin skills are routed, not hidden.** Skills from enabled Claude Code plugins (`/plugin install`) are read the way Claude Code loads them: installed and enabled plugins only, installed version only, from the folders each plugin declares. `doctor`, `status`, `index` and `hide` count them and add them to the router, so they stay findable even when the listing gets cut. Taproot never edits plugin files (plugin updates would overwrite the edit anyway), so they stay in the always-on list too. Turn off plugins you don't use with `/plugin`. `--no-plugins` leaves them out; with `--root`, add `--include-plugins` to bring them in.
+- **Connector and built-in skills are not counted.** Skills that MCP connectors or the app itself add to the listing never touch the disk, so Taproot can't see them. On a setup with many connectors the real listing is longer than `doctor` reports: leave headroom under the budget.
 - **One or two extra file reads per routed task.** Opening a branch file (or running `find.mjs`) and reading the target `SKILL.md` adds 1 to 2 tool calls when a skill is used.
 - **Small models need `--hint`.** As shown in the Haiku 5.5 live eval above, a router skill description on its own gets skipped too often; add `--hint ~/.claude/CLAUDE.md` (or `AGENTS.md` / `.mdc`).
 - **Native deferral may arrive upstream.** If harnesses eventually ship built-in skill search the way Claude Code defers MCP tools (`ENABLE_TOOL_SEARCH`), you can run `taproot restore` and delete the router in five seconds.

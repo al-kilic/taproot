@@ -26,7 +26,9 @@ export function readSkill(dir, root, extra = {}) {
   const text = readFileSync(file, "utf8");
   const { data, body, hasFrontmatter } = parseFrontmatter(text);
   const folderName = extra.originalFolder || basename(dir);
-  const name = String(data.name || folderName);
+  const bare = String(data.name || folderName);
+  // Claude Code lists plugin skills as "plugin:skill"; use the same name so counts and lookups match.
+  const name = extra.plugin ? `${extra.plugin}:${bare}` : bare;
   const headings = body.split("\n").filter((l) => /^#{1,3}\s/.test(l)).slice(0, 40).map((l) => l.replace(/^#+\s*/, "")).join(" ; ");
   const meta = typeof data.metadata === "object" && data.metadata ? data.metadata : {};
   const hiddenByTaproot = /^disable-model-invocation:.*# taproot$/m.test(text);
@@ -44,7 +46,8 @@ export function readSkill(dir, root, extra = {}) {
     hiddenByCodex,
     parkedByTaproot,
     originalEntry: extra.originalEntry ?? null,
-    isPlugin: Boolean(extra.isPlugin),
+    isPlugin: Boolean(extra.isPlugin || extra.plugin),
+    plugin: extra.plugin ?? null,
     path: realpathSync(file),
     linkPath: file,
     dir: realpathSync(dir),
@@ -90,7 +93,9 @@ function scanParkedDir(parkDir, seenReal, found) {
 
 // Finds skill folders (a folder holding SKILL.md). By default only the first level of each
 // root is scanned, which is what Claude Code and other harnesses load. `deep` walks the tree.
-export function scanRoots(roots, { deep = false, maxDepth = 8, extraParkDirs = [], pluginRoots = [] } = {}) {
+// `pluginSkillDirs` ([{ dir, plugin }], from plugins.js) adds skills from enabled Claude Code plugins.
+// `pluginRoots` (legacy) walks a whole plugin cache folder instead.
+export function scanRoots(roots, { deep = false, maxDepth = 8, extraParkDirs = [], pluginRoots = [], pluginSkillDirs = [] } = {}) {
   const found = [];
   const seenReal = new Set();
   const walk = (dir, root, depth, isPlugin = false) => {
@@ -118,6 +123,13 @@ export function scanRoots(roots, { deep = false, maxDepth = 8, extraParkDirs = [
   for (const pd of parkCandidates) scanParkedDir(pd, seenReal, found);
 
   for (const pr of pluginRoots) if (isDir(pr)) walk(pr, pr, 0, true);
+  for (const { dir, plugin } of pluginSkillDirs) {
+    let real;
+    try { real = realpathSync(dir); } catch { continue; }
+    if (seenReal.has(real)) continue;
+    seenReal.add(real);
+    try { found.push(readSkill(dir, dir, { plugin })); } catch { /* unreadable skill, skip */ }
+  }
 
   // Same skill installed twice (copies, plugin mirrors): keep the first by name + content hash.
   const byKey = new Map();

@@ -34,7 +34,7 @@ export const MCP_TOOLS = [
   },
 ];
 
-export function handleMcpRequest(msg, loadIndex, version = "0.1.0") {
+export function handleMcpRequest(msg, loadIndex, version = "0.1.1") {
   if (!msg || typeof msg !== "object") return null;
   const { id, method, params } = msg;
   const isNotification = id === undefined;
@@ -112,7 +112,7 @@ export function handleMcpRequest(msg, loadIndex, version = "0.1.0") {
   return err(-32601, `Method not found: ${method}`);
 }
 
-export function runMcpServer({ indexFile, version = "0.1.0", input = process.stdin, output = process.stdout } = {}) {
+export function runMcpServer({ indexFile, version = "0.1.1", input = process.stdin, output = process.stdout } = {}) {
   const loadIndex = () => {
     if (!existsSync(indexFile)) throw new Error(`No index at ${indexFile}`);
     return JSON.parse(readFileSync(indexFile, "utf8"));

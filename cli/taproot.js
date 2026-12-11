@@ -20,6 +20,7 @@ import {
 import { hintBlock, removeHint, writeHint } from "../src/hint.js";
 import { runMcpServer } from "../src/mcp.js";
 import { detectProjectStack, recommendPromotions } from "../src/promote.js";
+import { enabledPluginSkillDirs } from "../src/plugins.js";
 import { listingTokens, ROUTER_NAME, scanRoots } from "../src/scan.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -51,7 +52,9 @@ Options:
                      Default: <out>/taproot.config.json if it exists
   --hint <file>      also write a 3-line pointer to the router into this file (CLAUDE.md, AGENTS.md, *.mdc).
                      Makes the router trigger reliably. \`restore --hint <file>\` removes it
-  --include-plugins  also scan ~/.claude/plugins/cache (read-only) in status and doctor
+  --no-plugins       leave out skills from enabled Claude Code plugins. With the default roots they are
+                     counted and added to the router (never hidden or edited: the plugin manager owns them)
+  --include-plugins  add enabled plugin skills even when --root is given
   --strict           exit with code 1 in \`doctor\` if any error-level skill issues are found
   --json             machine-readable JSON output (find, status, doctor, promote)
   --deep             also find skills nested deeper than the first level
@@ -92,7 +95,8 @@ function parseArgs(argv) {
     else if (a === "--config") o.config = expandHome(argv[++i]);
     else if (a === "--deep") o.deep = true;
     else if (a === "--hint") o.hint = expandHome(argv[++i]);
-    else if (a === "--include-plugins") o.includePlugins = true;
+    else if (a === "--include-plugins") o.includePlugins = true; // default without --root; needed with --root
+    else if (a === "--no-plugins") o.noPlugins = true;
     else if (a === "--strict") o.strict = true;
     else if (a === "--json") o.json = true;
     else if (a === "--dry-run") o.dryRun = true;
@@ -101,6 +105,7 @@ function parseArgs(argv) {
     else if (a === "-h" || a === "--help") o.cmd = "help";
     else o.rest.push(a);
   }
+  o.explicitRoots = o.roots.length > 0;
   try {
     const resolved = resolveHarnessDefaults(o, homedir());
     o.roots = resolved.roots;
@@ -124,10 +129,13 @@ function loadConfig(o) {
   }
 }
 
-function pluginCacheRoots(o) {
-  if (!o.includePlugins) return [];
-  const p = join(homedir(), ".claude", "plugins", "cache");
-  return existsSync(p) ? [p] : [];
+// Skills from enabled Claude Code plugins (Claude Code harness only).
+function pluginSkills(o) {
+  if (o.noPlugins) return [];
+  // An explicit --root means "scan exactly these folders"; add plugins only if asked.
+  if (o.explicitRoots && !o.includePlugins) return [];
+  if (o.harnessName && o.harnessName !== "claude") return [];
+  return enabledPluginSkillDirs(homedir(), { projectDir: o.project ? resolve(".") : null });
 }
 
 function collect(o) {
@@ -136,7 +144,7 @@ function collect(o) {
   const { skills, duplicates } = scanRoots(o.roots, {
     deep: o.deep,
     extraParkDirs: [o.out],
-    pluginRoots: pluginCacheRoots(o),
+    pluginSkillDirs: pluginSkills(o),
   });
 
   let promoted = [];
@@ -163,7 +171,9 @@ const fmt = (n) => n.toLocaleString("en-US");
 function tokenSummary({ routed, kept, groups }) {
   const flat = routed.reduce((a, s) => a + listingTokens(s), 0);
   const router = routed.length ? Math.ceil((`- ${ROUTER_NAME}: ${routerDescription(routed, groups)}`).length / 4) : 0;
-  const keptT = kept.reduce((a, s) => a + listingTokens(s), 0);
+  // Plugin skills are routed (the router can point to them) but stay in the always-on list,
+  // because Taproot doesn't edit plugin files. Count them on both sides.
+  const keptT = kept.reduce((a, s) => a + listingTokens(s), 0) + routed.filter((s) => s.isPlugin).reduce((a, s) => a + listingTokens(s), 0);
   return { flat, router, keptT };
 }
 
@@ -203,7 +213,9 @@ function cmdIndex(o, { hide = false } = {}) {
   }
   if (c.kept.length) console.log(`${c.kept.length} kept in the always-on list: ${c.kept.map((s) => s.name).join(", ")}`);
   if (c.duplicates.length) console.log(`${c.duplicates.length} duplicate copies skipped (same name and content).`);
-  console.log(`Always-on listing, estimated: ${fmt(t.flat)} tokens for the routed skills -> ${fmt(t.router)} tokens for the router.`);
+  const stays = c.routed.filter((s) => s.isPlugin).length;
+  console.log(`Always-on listing, estimated: ${fmt(t.flat)} tokens for the routed skills -> ${fmt(t.router + t.keptT)} tokens` +
+    (t.keptT ? ` (router ${fmt(t.router)}, plus ${fmt(t.keptT)} for ${c.kept.length + stays} skill(s) that stay listed${stays ? `, ${stays} from plugins` : ""}).` : " for the router."));
 
   if (o.hint) {
     const changedHint = writeHint(o.hint, hintBlock(c.routed.length, c.groups, join(o.out, ROUTER_NAME)), { dryRun: o.dryRun });
@@ -341,13 +353,18 @@ function cmdDoctor(o) {
   const { skills, duplicates } = scanRoots(o.roots, {
     deep: o.deep,
     extraParkDirs: [o.out],
-    pluginRoots: pluginCacheRoots(o),
+    pluginSkillDirs: pluginSkills(o),
   });
   const report = auditSkills(skills, duplicates);
+  const pluginCount = skills.filter((s) => s.isPlugin).length;
+  const pluginNames = [...new Set(skills.filter((s) => s.plugin).map((s) => s.plugin))];
+  report.summary.plugins = { skills: pluginCount, plugins: pluginNames };
   if (o.json) {
     console.log(JSON.stringify(report, null, 2));
   } else {
     console.log(formatDoctorReport(report));
+    if (pluginCount) console.log(`\nIncludes ${pluginCount} skill(s) from enabled plugins (${pluginNames.join(", ")}). Taproot routes these but never hides or edits them; disable plugins you don't use with /plugin.`);
+    if (!o.harnessName || o.harnessName === "claude") console.log("Not counted: skills that MCP connectors and the app itself add to the listing. Those aren't on disk, so the real listing is longer than this; leave headroom under the budget.");
   }
   if (o.strict && report.summary.counts.error > 0) process.exit(1);
 }

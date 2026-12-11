@@ -15,6 +15,7 @@ import { addCodexMark, addMark, removeCodexMark, removeMark } from "../src/hide.
 import { hintBlock, removeHint, writeHint } from "../src/hint.js";
 import { handleMcpRequest } from "../src/mcp.js";
 import { detectProjectStack, recommendPromotions } from "../src/promote.js";
+import { enabledPluginSkillDirs } from "../src/plugins.js";
 import { scanRoots } from "../src/scan.js";
 
 const cli = join(dirname(fileURLToPath(import.meta.url)), "..", "cli", "taproot.js");
@@ -313,4 +314,48 @@ test("public package barrel exports core functions and CLI --version works", () 
   assert.equal(typeof api.runMcpServer, "function");
   const ver = execFileSync("node", [cli, "--version"], { encoding: "utf8" }).trim();
   assert.match(ver, /^\d+\.\d+\.\d+$/);
+});
+
+test("enabled Claude Code plugin skills are found, named plugin:skill, and never edited by hide", () => {
+  const home = mkdtempSync(join(tmpdir(), "taproot-home-"));
+  const cache = join(home, ".claude", "plugins", "cache");
+  // Plugin A: default skills/ layout, enabled.
+  const a = join(cache, "mkt", "writer", "1.0.0");
+  skill(join(a, "skills"), "polish", "Rewrite prose so it reads like the writer.");
+  mkdirSync(join(a, ".claude-plugin"), { recursive: true });
+  writeFileSync(join(a, ".claude-plugin", "plugin.json"), JSON.stringify({ name: "writer" }));
+  // Plugin B: skill at the plugin root ("skills": ["./"]), enabled.
+  const b = join(cache, "mkt2", "solo", "2.0.0");
+  mkdirSync(join(b, ".claude-plugin"), { recursive: true });
+  writeFileSync(join(b, ".claude-plugin", "plugin.json"), JSON.stringify({ name: "solo", skills: ["./"] }));
+  writeFileSync(join(b, "SKILL.md"), "---\nname: solo\ndescription: One skill at the plugin root.\n---\n\nBody.\n");
+  // Plugin C: installed but disabled.
+  const c = join(cache, "mkt", "off", "1.0.0");
+  skill(join(c, "skills"), "hidden-one", "Should not be listed.");
+  writeFileSync(join(home, ".claude", "plugins", "installed_plugins.json"), JSON.stringify({ version: 2, plugins: {
+    "writer@mkt": [{ scope: "user", installPath: a, version: "1.0.0" }],
+    "solo@mkt2": [{ scope: "user", installPath: b, version: "2.0.0" }],
+    "off@mkt": [{ scope: "user", installPath: c, version: "1.0.0" }],
+  } }));
+  writeFileSync(join(home, ".claude", "settings.json"), JSON.stringify({ enabledPlugins: { "writer@mkt": true, "solo@mkt2": true, "off@mkt": false } }));
+
+  const dirs = enabledPluginSkillDirs(home);
+  assert.deepEqual(dirs.map((d) => d.plugin).sort(), ["solo", "writer"]);
+  const { skills } = scanRoots([], { pluginSkillDirs: dirs });
+  assert.deepEqual(skills.map((s) => s.name).sort(), ["solo:solo", "writer:polish"]);
+  assert.ok(skills.every((s) => s.isPlugin));
+
+  // Through the CLI with HOME pointed at the fake home: plugins are routed, but files stay untouched.
+  const userSkills = join(home, ".claude", "skills");
+  skill(userSkills, "pdf", "Read, merge, split and fill PDF files.");
+  const before = readFileSync(join(a, "skills", "polish", "SKILL.md"), "utf8");
+  execFileSync("node", [cli, "hide"], { encoding: "utf8", env: { ...process.env, HOME: home } });
+  assert.equal(readFileSync(join(a, "skills", "polish", "SKILL.md"), "utf8"), before);
+  const index = JSON.parse(readFileSync(join(userSkills, "taproot", "index.json"), "utf8"));
+  assert.ok(index.skills.some((s) => s.name === "writer:polish"));
+  assert.match(readFileSync(join(userSkills, "pdf", "SKILL.md"), "utf8"), /# taproot/);
+  const doctor = execFileSync("node", [cli, "doctor", "--json"], { encoding: "utf8", env: { ...process.env, HOME: home } });
+  assert.equal(JSON.parse(doctor).summary.plugins.skills, 2);
+  const noPlugins = execFileSync("node", [cli, "doctor", "--json", "--no-plugins"], { encoding: "utf8", env: { ...process.env, HOME: home } });
+  assert.equal(JSON.parse(noPlugins).summary.plugins.skills, 0);
 });

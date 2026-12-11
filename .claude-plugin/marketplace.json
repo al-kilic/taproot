@@ -4,7 +4,7 @@
   "description": "Taproot skill router and diagnostics for AI coding agents.",
   "metadata": {
     "description": "Taproot skill router and diagnostics for AI coding agents.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "owner": {
     "name": "Alan Kilic",
@@ -14,7 +14,7 @@
     {
       "name": "taproot",
       "source": "./",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Audit, route, and search hundreds of installed Agent Skills behind one ~90-token router skill.",
       "author": {
         "name": "Alan Kilic",

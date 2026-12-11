@@ -20,5 +20,6 @@ export {
 } from "./hide.js";
 export { hintBlock, removeHint, writeHint } from "./hint.js";
 export { handleMcpRequest, MCP_TOOLS, runMcpServer } from "./mcp.js";
+export { enabledPluginIds, enabledPluginSkillDirs } from "./plugins.js";
 export { detectProjectStack, recommendPromotions } from "./promote.js";
 export { listingTokens, PARK_DIR_NAME, readSkill, ROUTER_NAME, scanRoots } from "./scan.js";

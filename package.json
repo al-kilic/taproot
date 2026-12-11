@@ -1,6 +1,6 @@
 {
   "name": "taproot-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One router skill in front of all your agent skills: install hundreds, pay the context cost of one.",
   "mcpName": "io.github.al-kilic/taproot",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "taproot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One router skill in front of all your agent skills: route hundreds of skills behind a ~90-token index with BM25 search.",
   "author": {
     "name": "Alan Kilic",

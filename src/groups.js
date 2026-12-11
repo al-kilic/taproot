@@ -15,7 +15,7 @@ export const TAXONOMY = [
   ["security", "security", "security secure vulnerability vulnerabilities audit audits auditing cve exploit semgrep codeql taint sarif attack threat crypto cryptographic constant-time supply chain scanner smart contract blockchain solana zeroize yara wycheproof"],
   ["ai-ml", "AI and ML", "ai llm model models prompt prompts anthropic openai gemini ml training train dataset datasets huggingface transformers embedding embeddings inference mcp agent rag fine-tune gradio"],
   ["payments", "payments", "stripe payment payments billing checkout subscription subscriptions invoice invoices connect pricing metronome"],
-  ["writing", "writing", "writing write writer copy copywriting blog content marketing seo email newsletter communication comms announcement documentation coauthoring internal guidelines"],
+  ["writing", "writing", "writing write writer copy copywriting blog content marketing seo email newsletter communication comms announcement documentation coauthoring internal guidelines prose editing edit rewrite rewriting proofread tone voice style humanize humanizer"],
   ["workflow", "git, planning, code review", "git github pr pull request review reviews branch worktree worktrees commit plan plans planning brainstorm refactor refactoring subagent subagents workflow triage issue issues cli"],
   ["data", "data", "data analytics chart charts csv visualization dashboard dashboards metrics notebook pandas"],
 ].map(([id, label, words]) => ({ id, label, words: new Set(tokenize(words)) }));
